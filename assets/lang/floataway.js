@@ -65,17 +65,17 @@ if (window.TSLang) TSLang.add({
    "t": "sekali bayar",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Bayar sekali sahaja, tak perlu bayar lagi.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Bayar sekali sahaja. Tiada langganan.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Semua kemas kini akan datang percuma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Kekal milik anda pada telefon itu.</b>Ia meliputi telefon tempat anda membelinya, selagi anda terus menggunakannya.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Kekal milik anda pada telefon itu.</b>Ia meliputi telefon tempat anda membelinya, selagi anda terus menggunakannya. Telefon baharu atau tetapan semula kilang? Kod ganti pertama anda percuma.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -467,17 +467,17 @@ if (window.TSLang) TSLang.add({
    "t": "sekali bayar",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Bayar sekali, selesai.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Bayar sekali. Tanpa langganan.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Semua update berikutnya gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Tetap milik Anda di ponsel itu.</b>Berlaku untuk ponsel tempat Anda membelinya, selama Anda masih memakainya.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Tetap milik Anda di ponsel itu.</b>Berlaku untuk ponsel tempat Anda membelinya, selama Anda masih memakainya. Ganti ponsel atau reset pabrik? Kode pengganti pertama Anda gratis.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -869,17 +869,17 @@ if (window.TSLang) TSLang.add({
    "t": "ครั้งเดียว",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>จ่ายครั้งเดียว จบ</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>จ่ายครั้งเดียว ไม่มีค่าสมาชิก</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>อัปเดตครั้งต่อไปฟรีทั้งหมด</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ใช้ได้บนเครื่องที่คุณซื้อ นานเท่าที่คุณยังใช้เครื่องนั้นอยู่",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ใช้ได้บนเครื่องที่คุณซื้อ นานเท่าที่คุณยังใช้เครื่องนั้นอยู่ เปลี่ยนเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงาน? รหัสทดแทนครั้งแรก⁠ฟรี",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "ดูทุกเวอร์ชันบน GitHub",
@@ -1271,17 +1271,17 @@ if (window.TSLang) TSLang.add({
    "t": "một lần",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Trả một lần là xong.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Trả một lần. Không có gói đăng ký.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Cập nhật sau này đều miễn phí.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Áp dụng cho điện thoại mà bạn mua ứng dụng trên đó, bạn dùng bao lâu cũng được.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Áp dụng cho điện thoại mà bạn mua ứng dụng trên đó, bạn dùng bao lâu cũng được. Đổi điện thoại mới hoặc khôi phục cài đặt gốc? Mã thay thế đầu tiên của bạn miễn phí.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Xem mọi phiên bản trên GitHub",
@@ -1673,17 +1673,17 @@ if (window.TSLang) TSLang.add({
    "t": "isang beses lang",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Minsan lang magbabayad.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Isang beses lang magbabayad. Walang subscription.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Libre ang lahat ng susunod na update.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Sakop nito ang phone na pinagbilhan mo, hangga't ginagamit mo ito.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Sakop nito ang phone na pinagbilhan mo, hangga't ginagamit mo ito. Bagong phone o factory reset? Libre ang una mong kapalit na code.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Lahat ng bersyon sa GitHub",
@@ -2075,17 +2075,17 @@ if (window.TSLang) TSLang.add({
    "t": "一次付清",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>一次付费，不再续费。</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>一次付费，没有订阅。</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>以后的更新全部免费。</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>这部手机上永久有效。</b>对你购买时用的那部手机有效，只要你还在用。",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>这部手机上永久有效。</b>对你购买时用的那部手机有效，只要你还在用。换新手机或恢复出厂设置？第一次补发解锁码免⁠费。",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "GitHub 上的全部版本",
@@ -2477,17 +2477,17 @@ if (window.TSLang) TSLang.add({
    "t": "un solo pago",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Pagas una vez y ya.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Pagas una vez. Sin suscripción.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Todas las actualizaciones futuras son gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Tuya para siempre en ese celular.</b>Cubre el celular donde la compras, mientras lo sigas usando.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Tuya para siempre en ese celular.</b>Cubre el celular donde la compras, mientras lo sigas usando. ¿Celular nuevo o restablecimiento de fábrica? Tu primer código de reemplazo es gratis.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Todas las versiones en GitHub",
@@ -2879,17 +2879,17 @@ if (window.TSLang) TSLang.add({
    "t": "jednorazowo",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Płacisz raz i masz spokój.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Płacisz raz. Bez subskrypcji.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Wszystkie przyszłe aktualizacje za darmo.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Obejmuje telefon, na którym ją kupisz, dopóki z niego korzystasz.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Obejmuje telefon, na którym ją kupisz, dopóki z niego korzystasz. Nowy telefon albo reset do ustawień fabrycznych? Pierwszy kod zastępczy dostajesz za darmo.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Wszystkie wersje na GitHubie",
@@ -3281,17 +3281,17 @@ if (window.TSLang) TSLang.add({
    "t": "jednorázově",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Zaplatíte jednou a máte klid.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Zaplatíte jednou. Žádné předplatné.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Každá další aktualizace zdarma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Ve vašem telefonu navždy.</b>Platí pro telefon, na kterém aplikaci koupíte, dokud ho používáte.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Ve vašem telefonu navždy.</b>Platí pro telefon, na kterém aplikaci koupíte, dokud ho používáte. Nový telefon nebo obnovení továrního nastavení? První náhradní kód máte zdarma.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Všechny verze na GitHubu",
@@ -3683,17 +3683,17 @@ if (window.TSLang) TSLang.add({
    "t": "один раз",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>Платите один раз, и всё.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>Платите один раз. Без подписки.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>Все обновления бесплатны.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>Навсегда на этом телефоне.</b>Покупка действует на телефоне, на котором вы её сделали, пока вы им пользуетесь.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>Навсегда на этом телефоне.</b>Покупка действует на телефоне, на котором вы её сделали, пока вы им пользуетесь. Новый телефон или сброс до заводских настроек? Первый код на замену бесплатный.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "Все версии на GitHub",
@@ -4085,17 +4085,17 @@ if (window.TSLang) TSLang.add({
    "t": "مرة واحدة",
    "en": "once"
   },
-  "n.pay-once-never-again.1e1dxx": {
-   "t": "<b>تدفع مرة واحدة فقط.</b>",
-   "en": "<b>Pay once, never again.</b>"
+  "n.pay-once-no-subscripti.bmcunp": {
+   "t": "<b>تدفع مرة واحدة. بلا اشتراك.</b>",
+   "en": "<b>Pay once. No&nbsp;subscription.</b>"
   },
   "n.every-future-update-is.1fjslkb": {
    "t": "<b>كل التحديثات القادمة مجانية.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.stss27": {
-   "t": "<b>يبقى لك على هذا الهاتف.</b>يغطي الهاتف الذي اشتريته عليه، طالما بقيت تستخدمه.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it."
+  "n.yours-for-good-on-that.ax8g7y": {
+   "t": "<b>يبقى لك على هذا الهاتف.</b>يغطي الهاتف الذي اشتريته عليه، طالما بقيت تستخدمه. هاتف جديد أو إعادة ضبط المصنع؟ رمز الاستبدال الأول مجاني.",
+   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
   },
   "cta.all": {
    "t": "كل الإصدارات على GitHub",

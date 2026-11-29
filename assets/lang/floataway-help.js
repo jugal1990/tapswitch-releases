@@ -37,6 +37,10 @@ if (window.TSLang) TSLang.add({
    "t": "Apa berlaku apabila 14 hari tamat?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Bagaimana jika saya bertukar telefon baharu atau menetapkan semula telefon saya?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Saya sudah nyahpasang FloatAway, tetapi fail yang dikongsi masih dibuka dalam skrin penuh. Bagaimana cara memulihkannya seperti asal?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -80,6 +84,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway berhenti. FloatAway akan mengajak anda membelinya. Aplikasi sidebar kembali dibuka dalam tetingkap kecil, seperti sebelum ini. Fail yang dikongsi pun kembali seperti asal. Sidebar folders anda akan dibuang. Jika anda membeli, anda perlu menyediakan folder anda semula. Jika tidak, anda tidak berhutang apa-apa.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Kod anda terikat pada satu telefon. Ia terus berfungsi selepas kemas kini, dan kod yang sama berfungsi semula jika anda memasang semula FloatAway. Tetapan semula kilang atau telefon baharu memberi telefon itu Device ID baharu, jadi ia memerlukan kod baharu. Penggantian pertama anda percuma: e-melkan resit anda kepada <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Selepas itu, telefon baharu atau tetapan semula kilang yang seterusnya memerlukan pembelian baharu.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Simpan e-mel buka kunci anda. Kod anda juga ada di bawah “Settings” dalam aplikasi.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Suis perkongsian itu ialah tetapan telefon, jadi ia kekal walaupun FloatAway sudah tiada. Pasang semula FloatAway, jalankan persediaan sekali lagi, dan matikan suis itu di skrin utama FloatAway. Selepas itu barulah anda boleh nyahpasangnya.",
@@ -227,6 +239,10 @@ if (window.TSLang) TSLang.add({
    "t": "Apa yang terjadi setelah 14 hari habis?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Bagaimana kalau saya ganti ponsel atau mereset ponsel saya?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Saya sudah uninstall FloatAway, tapi file yang dibagikan masih terbuka di layar penuh. Bagaimana cara membatalkannya?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -270,6 +286,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway berhenti. FloatAway akan menawarkan pembelian. Aplikasi sidebar kembali terbuka di jendela kecil, seperti sebelumnya. File yang dibagikan juga kembali seperti semula. Sidebar folders Anda dihapus. Kalau Anda membeli, folder perlu Anda atur lagi. Kalau tidak, Anda tidak berutang apa pun.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Kode Anda terikat ke satu ponsel. Kode ini tetap berfungsi setelah pembaruan, dan kode yang sama berfungsi lagi jika Anda memasang ulang FloatAway. Reset pabrik atau ponsel baru membuat ponsel mendapat Device ID baru, jadi perlu kode baru. Penggantian pertama Anda gratis: kirim bukti pembayaran Anda lewat email ke <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Setelah itu, ponsel baru atau reset pabrik berikutnya memerlukan pembelian baru.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Simpan email buka kunci Anda. Kode Anda juga ada di “Settings” di dalam aplikasi.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Sakelar berbagi itu adalah setelan ponsel, jadi tetap ada meski FloatAway sudah dihapus. Instal ulang FloatAway, jalankan pengaturannya lagi, lalu matikan sakelar itu di layar utama FloatAway. Setelah itu, Anda bisa uninstall.",
@@ -417,6 +441,10 @@ if (window.TSLang) TSLang.add({
    "t": "เมื่อครบ 14 วันแล้วจะเป็นอย่างไร?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "ถ้าเปลี่ยนโทรศัพท์เครื่องใหม่ หรือรีเซ็ตเครื่อง ต้องทำอย่างไร",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "ถอนการติดตั้ง FloatAway ไปแล้ว แต่ไฟล์ที่แชร์ยังเปิดเต็มจออยู่ จะเปลี่ยนกลับอย่างไร?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -460,6 +488,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway จะหยุดทำงาน และชวนให้คุณซื้อ แอปจากแถบด้านข้างจะกลับไปเปิดในหน้าต่างเล็กเหมือนก่อน ไฟล์ที่แชร์ก็กลับเป็นแบบเดิมด้วย โฟลเดอร์ในแถบด้านข้างจะถูกลบออก ถ้าซื้อ ก็ต้องตั้งค่าโฟลเดอร์ใหม่อีกครั้ง ถ้าไม่ซื้อ คุณก็ไม่ต้องจ่ายอะไร",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "รหัสของคุณผูกกับโทรศัพท์หนึ่งเครื่อง รหัสนี้ใช้ได้ต่อเนื่องแม้มีการอัปเดต และถ้าคุณติดตั้ง FloatAway ใหม่ ก็ใช้รหัสเดิมได้อีก การรีเซ็ตเป็นค่าโรงงานหรือการเปลี่ยนเครื่องใหม่จะทำให้เครื่องมี Device ID ใหม่ จึงต้องใช้รหัสใหม่ การเปลี่ยนรหัสครั้งแรกฟรี ส่งใบเสร็จของคุณทางอีเมลไปที่ <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a> หลังจากนั้น หากเปลี่ยนเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงานอีก ต้องซื้อใหม่",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "เก็บอีเมลปลดล็อกของคุณไว้ รหัสของคุณยังดูได้ใน “Settings” ของแอปด้วย",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "สวิตช์การแชร์เป็นการตั้งค่าของโทรศัพท์ จึงยังค้างอยู่แม้ไม่มี FloatAway แล้ว ให้ติดตั้ง FloatAway ใหม่ ตั้งค่าอีกครั้ง แล้วปิดสวิตช์บนหน้าจอหลักของ FloatAway จากนั้นจึงถอนการติดตั้งได้",
@@ -607,6 +643,10 @@ if (window.TSLang) TSLang.add({
    "t": "Hết 14 ngày thì sao?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Nếu tôi đổi điện thoại mới hoặc khôi phục cài đặt gốc thì sao?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Tôi đã gỡ FloatAway nhưng tệp chia sẻ vẫn mở toàn màn hình. Làm sao để trả lại như cũ?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -650,6 +690,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway ngừng hoạt động. Ứng dụng sẽ mời bạn mua. Ứng dụng trên thanh bên lại mở trong cửa sổ nhỏ như trước. Tệp chia sẻ cũng trở lại như cũ. Thư mục trên thanh bên sẽ bị gỡ. Nếu mua, bạn thêm lại thư mục của mình. Nếu không mua, bạn không mất gì cả.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Mã của bạn gắn với một chiếc điện thoại. Mã vẫn dùng được sau các lần cập nhật, và chính mã đó dùng lại được nếu bạn cài lại FloatAway. Khôi phục cài đặt gốc hoặc đổi điện thoại mới sẽ cho điện thoại một Device ID mới, nên cần mã mới. Lần thay thế đầu tiên của bạn miễn phí: hãy gửi email kèm biên lai đến <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Sau đó, đổi sang điện thoại mới hoặc khôi phục cài đặt gốc thêm lần nữa thì cần mua mới.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Hãy giữ email mở khóa của bạn. Mã của bạn cũng nằm trong “Settings” của ứng dụng.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Công tắc chia sẻ là một cài đặt của điện thoại, nên nó vẫn còn sau khi gỡ FloatAway. Hãy cài lại FloatAway, chạy lại phần cài đặt, rồi tắt công tắc đó trên màn hình chính của FloatAway. Sau đó bạn có thể gỡ ứng dụng.",
@@ -797,6 +845,10 @@ if (window.TSLang) TSLang.add({
    "t": "Ano ang mangyayari kapag natapos ang 14 na araw?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Paano kung bumili ako ng bagong phone o i-reset ko ang phone ko?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "In-uninstall ko ang FloatAway pero bumubukas pa rin nang full screen ang mga shared file. Paano ito ibabalik sa dati?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -840,6 +892,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "Titigil ang FloatAway. Aalukin ka ng FloatAway na bilhin ito. Babalik sa maliit na window ang mga app sa sidebar, gaya ng dati. Babalik din sa dati ang mga shared file. Aalisin ang mga sidebar folder mo. Kung bibili ka, ise-set up mo ulit ang mga folder mo. Kung hindi, wala kang babayaran.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Nakatali sa isang phone ang code mo. Patuloy itong gumagana kahit may update, at gagana ulit ang parehong code kung muli mong i-install ang FloatAway. Kapag nag-factory reset o nagpalit ng bagong phone, magkakaroon ang phone ng bagong Device ID, kaya kailangan nito ng bagong code. Libre ang una mong kapalit: i‑email ang resibo mo sa <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Pagkatapos nito, kailangan na ng bagong bili kapag nagpalit ka ng phone o nag-factory reset ulit.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Itago ang unlock email mo. Makikita rin ang code mo sa Settings sa loob ng app.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Setting ng phone ang sharing switch, kaya nananatili ito kahit wala na ang FloatAway. I-install ulit ang FloatAway, gawin ulit ang setup, at i-off ito sa home screen ng FloatAway. Pagkatapos, puwede mo na itong i-uninstall.",
@@ -987,6 +1047,10 @@ if (window.TSLang) TSLang.add({
    "t": "14 天到期后会怎样？",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "换新手机或重置手机怎么办？",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "我卸载了 FloatAway，分享的文件还是全屏打开。怎么改回来？",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1030,6 +1094,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway 会停止工作，并提示你购买。侧边栏应用又会像以前一样在小窗里打开，分享的文件也会恢复原样。侧边栏文件夹会被移除。如果购买，需要重新设置文件夹；如果不买，什么都不用付。",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "你的解锁码只绑定一部手机。更新后它照常有效，重新安装 FloatAway 后同一个解锁码也能再次使用。恢复出厂设置或换新手机后，手机会有新的 Device ID，所以需要新的解锁码。第一次更换免费：请把收据发邮件到 <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>。之后再换新手机或再次恢复出厂设置，就需要重新购买。",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "请保存好解锁邮件。解锁码也可以在应用的“Settings”里找到。",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "分享开关是一项手机设置，所以卸载 FloatAway 后它还在。重新安装 FloatAway，再走一遍设置，然后在 FloatAway 主页把开关关掉，之后就可以卸载了。",
@@ -1177,6 +1249,10 @@ if (window.TSLang) TSLang.add({
    "t": "¿Qué pasa cuando terminan los 14 días?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "¿Y si compro un celular nuevo o restablezco el mío?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Desinstalé FloatAway y los archivos compartidos se siguen abriendo en pantalla completa. ¿Cómo lo deshago?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1220,6 +1296,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway se detiene y te invita a comprarla. Las apps de la barra lateral vuelven a abrirse en la ventana pequeña, como antes. Los archivos compartidos también vuelven a como estaban. Se quitan tus carpetas de la barra lateral. Si la compras, vuelves a configurarlas. Si no, no debes nada.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Tu código está ligado a un solo celular. Sigue funcionando tras las actualizaciones, y el mismo código vuelve a funcionar si reinstalas FloatAway. Un restablecimiento de fábrica o un celular nuevo le da al celular un Device ID nuevo, así que necesita un código nuevo. Tu primer reemplazo es gratis: envía tu recibo por correo a <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Después de eso, un celular nuevo u otro restablecimiento de fábrica requiere una compra nueva.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Guarda tu correo de desbloqueo. Tu código también está en “Settings”, dentro de la app.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "El interruptor de archivos compartidos es un ajuste del celular, así que se queda aunque FloatAway ya no esté. Vuelve a instalar FloatAway, haz la configuración otra vez y desactívalo en la pantalla de inicio de FloatAway. Después ya puedes desinstalarla.",
@@ -1367,6 +1451,10 @@ if (window.TSLang) TSLang.add({
    "t": "Co się dzieje po 14 dniach?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Co, jeśli kupię nowy telefon albo zresetuję obecny?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Po odinstalowaniu FloatAway udostępnione pliki nadal otwierają się na pełnym ekranie. Jak to cofnąć?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1410,6 +1498,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway przestaje działać i proponuje zakup. Aplikacje z paska bocznego znów otwierają się w małym oknie, jak wcześniej. Udostępnione pliki też wracają do poprzedniego stanu. Foldery na pasku bocznym zostają usunięte. Jeśli kupisz aplikację, skonfigurujesz je ponownie. Jeśli nie, nic nie płacisz.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Twój kod jest przypisany do jednego telefonu. Działa po aktualizacjach, a ten sam kod zadziała ponownie po ponownym zainstalowaniu FloatAway. Reset do ustawień fabrycznych lub nowy telefon nadaje telefonowi nowy Device ID, więc potrzebny jest nowy kod. Pierwsza wymiana jest bezpłatna: wyślij potwierdzenie zakupu e-mailem na adres <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Później nowy telefon albo kolejny reset do ustawień fabrycznych wymaga nowego zakupu.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Zachowaj e-mail z kodem odblokowującym. Kod znajdziesz też w „Settings” w aplikacji.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Przełącznik udostępniania to ustawienie telefonu, więc zostaje po usunięciu FloatAway. Zainstaluj FloatAway ponownie, przejdź konfigurację jeszcze raz i wyłącz go na ekranie głównym FloatAway. Potem możesz odinstalować aplikację.",
@@ -1557,6 +1653,10 @@ if (window.TSLang) TSLang.add({
    "t": "Co se stane, až 14 dní skončí?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Co když si pořídím nový telefon nebo ten svůj resetuji?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "Po odinstalování FloatAway se sdílené soubory pořád otevírají přes celou obrazovku. Jak to vrátit?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1600,6 +1700,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway přestane fungovat a nabídne vám koupi. Aplikace z postranního panelu se znovu otevírají v malém okně, jako předtím. Sdílené soubory se také vrátí. Vaše složky v postranním panelu se odeberou. Pokud aplikaci koupíte, nastavíte je znovu. Pokud ne, nic nedlužíte.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Váš kód je vázaný na jeden telefon. Po aktualizacích dál funguje a stejný kód znovu funguje i po opětovné instalaci aplikace FloatAway. Obnovení továrního nastavení nebo nový telefon dá telefonu nové Device ID, takže je potřeba nový kód. První náhrada je zdarma: pošlete e-mailem doklad o koupi na <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Potom už nový telefon nebo další obnovení továrního nastavení vyžaduje novou koupi.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Uschovejte si e-mail s odemykacím kódem. Kód najdete také v „Settings“ v aplikaci.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Přepínač sdílení je nastavení telefonu, takže zůstane, i když FloatAway odinstalujete. Nainstalujte FloatAway znovu, projděte nastavení ještě jednou a vypněte ho na domovské obrazovce FloatAway. Potom ji můžete odinstalovat.",
@@ -1747,6 +1855,10 @@ if (window.TSLang) TSLang.add({
    "t": "Что будет, когда 14 дней закончатся?",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "Что, если я куплю новый телефон или сделаю сброс настроек?",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "FloatAway удалён, а файлы, которыми я делюсь, всё ещё открываются на весь экран. Как это вернуть?",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1790,6 +1902,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "FloatAway перестаёт работать и предлагает его купить. Приложения с боковой панели снова открываются в маленьком окне, как раньше. Файлы, которыми вы делитесь, тоже возвращаются к прежнему виду. Папки на боковой панели удаляются. Если купите, папки нужно будет настроить заново. Если нет, вы ничего не должны.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "Ваш код привязан к одному телефону. Он продолжает работать после обновлений, и тот же код снова подойдёт, если вы переустановите FloatAway. После сброса до заводских настроек или на новом телефоне у устройства появляется новый Device ID, поэтому нужен новый код. Первая замена бесплатна: отправьте чек на <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. После этого новый телефон или ещё один сброс до заводских настроек потребует новой покупки.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "Сохраните письмо с кодом разблокировки. Код также есть в «Settings» внутри приложения.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "Переключатель для файлов меняет настройку телефона, поэтому она остаётся и после удаления FloatAway. Установите FloatAway снова, пройдите настройку и выключите этот переключатель на главном экране FloatAway. После этого приложение можно удалить.",
@@ -1937,6 +2057,10 @@ if (window.TSLang) TSLang.add({
    "t": "ماذا يحدث عند انتهاء الأيام الـ14؟",
    "en": "What happens when the 14 days end?"
   },
+  "n.what-if-i-get-a-new-ph.1pxk2z2": {
+   "t": "ماذا لو اشتريت هاتفًا جديدًا أو أعدت ضبط هاتفي؟",
+   "en": "What if I get a new phone or reset mine?"
+  },
   "q4": {
    "t": "ألغيت تثبيت FloatAway وما زالت الملفات التي أشاركها تفتح بملء الشاشة. كيف أتراجع عن ذلك؟",
    "en": "I uninstalled FloatAway and shared files still open full screen. How do I undo it?"
@@ -1980,6 +2104,14 @@ if (window.TSLang) TSLang.add({
   "n.floataway-stops-floata.zhr6db": {
    "t": "يتوقف FloatAway ويطلب منك شراءه. وتعود تطبيقات الشريط الجانبي إلى الفتح في النافذة الصغيرة، كما كانت من قبل. وتعود الملفات المشتركة كما كانت أيضًا. وتُزال مجلدات الشريط الجانبي. إن اشتريته، فستعيد إعداد مجلداتك. وإن لم تشترِه، فلن تدفع شيئًا.",
    "en": "FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing."
+  },
+  "n.your-code-is-tied-to-o.6edsa4": {
+   "t": "رمزك مرتبط بهاتف واحد. يستمر في العمل بعد التحديثات، ويعمل الرمز نفسه من جديد إذا أعدت تثبيت FloatAway. إعادة ضبط المصنع أو الهاتف الجديد تعطي الهاتف Device ID جديدًا، لذلك يحتاج إلى رمز جديد. الاستبدال الأول مجاني: أرسل إيصالك بالبريد الإلكتروني إلى <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. بعد ذلك، يتطلب الهاتف الجديد أو إعادة ضبط مصنع أخرى عملية شراء جديدة.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  },
+  "n.keep-your-unlock-email.3mwa1i": {
+   "t": "احتفظ بالبريد الإلكتروني الذي وصلك فيه الرمز. الرمز موجود أيضًا في «Settings» داخل التطبيق.",
+   "en": "Keep your unlock email. Your code is also under Settings in the app."
   },
   "a4.1": {
    "t": "مفتاح المشاركة هو إعداد في الهاتف، لذلك يبقى بعد إزالة FloatAway. أعد تثبيت FloatAway، وأكمل الإعداد مرة أخرى، ثم أوقف المفتاح من الشاشة الرئيسية لـ FloatAway. بعدها يمكنك إلغاء تثبيته.",
