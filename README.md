@@ -82,9 +82,10 @@ TapSwitch works on your phone before you pay rather than after. When the trial e
 puts your **access card** back as the NFC default and stops switching, so your doors keep
 working exactly as they did before you installed it.
 
-Your code is shown again any time under **About TapSwitch**. A factory reset gives the phone a new
-identity, so that does need a fresh code: email your receipt to hello@tapswitch.fyi and you
-get one.
+Your code is shown again any time under **Settings**. The same code works again if you reinstall
+TapSwitch on this phone. A factory reset or a new phone needs a new code: email your receipt to
+hello@tapswitch.fyi and you get one free replacement code. After that, a new phone or another factory
+reset needs a new purchase.
 
 ***
 
@@ -97,7 +98,7 @@ TapSwitch looks for a newer version once a day and puts a quiet notice in your n
 shade. No sound, no vibration, no banner across your screen, because an app that promises you
 never have to open it should not shout. Tap the notice and it tells you what changed and hands
 you the file. It downloads nothing by itself and installs nothing by itself, so the moment you
-update is yours to pick. The same thing sits under **About** whenever you want to look.
+update is yours to pick. The same thing sits under **Settings** whenever you want to look.
 
 If you would rather a tool did it, point [Obtainium](https://github.com/ImranR98/Obtainium) at
 this repository and it will track releases for you.
@@ -111,7 +112,7 @@ in front, and TapSwitch runs in the main profile only. It needs Android 16 or ne
 and used daily on Oppo ColorOS, and no other phones have been tested yet. The
 [download page](https://tapswitch.fyi/#careful) has the rest.
 
-Something not working? **About TapSwitch**, then **Report a problem**, writes a diagnostic log
+Something not working? **Settings**, then **Report a problem**, writes a diagnostic log
 into the message for you. Anything else, write to hello@tapswitch.fyi.
 
 ***
