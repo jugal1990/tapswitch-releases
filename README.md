@@ -75,7 +75,7 @@ the moment the payment clears, with a copy by email.
 | **Tied to your phone** | A code works on one handset and nowhere else |
 | **Never expires** | No subscription, no renewal, no account |
 | **Survives a reinstall** | Uninstall the app or clear its data, your unlock returns |
-| **No server** | Your unlock is verified on the phone, never checked online |
+| **Checked on the phone** | Your unlock is verified on the phone. The list check sends no code and no Device ID |
 
 **No refunds.** The 14 days are free and nothing is held back in them, so you find out whether
 TapSwitch works on your phone before you pay rather than after. When the trial ends, TapSwitch
@@ -84,8 +84,11 @@ working exactly as they did before you installed it.
 
 Your code is shown again any time under **Settings**. The same code works again if you reinstall
 TapSwitch on this phone. A factory reset or a new phone needs a new code: email your receipt to
-hello@tapswitch.fyi and you get one free replacement code. After that, a new phone or another factory
-reset needs a new purchase.
+hello@tapswitch.fyi and you get a free replacement code, each time you move. The old code stops working
+once that phone goes online with the latest TapSwitch. TapSwitch learns this from a short signed list
+that it downloads when it checks for updates, once a day and when you open Settings. The check sends no
+code and no Device ID. A phone on an older version, or one that never goes online, keeps its old code.
+Your new phone is never affected.
 
 ***
 
@@ -97,7 +100,7 @@ involved.
 TapSwitch looks for a newer version once a day and puts a quiet notice in your notification
 shade. No sound, no vibration, no banner across your screen, because an app that promises you
 never have to open it should not shout. Tap the notice and it tells you what changed and hands
-you the file. It downloads nothing by itself and installs nothing by itself, so the moment you
+you the file. It downloads no app file by itself and installs nothing by itself, so the moment you
 update is yours to pick. The same thing sits under **Settings** whenever you want to look.
 
 If you would rather a tool did it, point [Obtainium](https://github.com/ImranR98/Obtainium) at

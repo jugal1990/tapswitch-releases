@@ -85,7 +85,7 @@
       "name": "Is TapSwitch safe, and can it see my cards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader. It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it."
+        "text": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader. It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it."
       }
     },
     {
@@ -109,7 +109,7 @@
       "name": "What if I get a new phone or reset mine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to hello@tapswitch.fyi. After that, a new phone or another factory reset needs a new purchase. Keep your unlock email. Your code is also under Settings in the app."
+        "text": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to hello@tapswitch.fyi. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected. Keep your unlock email. Your code is also under Settings in the app."
       }
     },
     {
@@ -216,7 +216,9 @@ html { scroll-padding-top: calc(64px + var(--strip-h, 0px)); }
 :root { --blue-text: #2160CB; } /* the darker blue for text on the pale strip (4.5 to 1 and up) */
 :root[data-theme="dark"] { --blue-text: #6FA8FF; }
 /* 44 px tap areas that look the same: padding that the matching negative margin takes back */
-td > a:only-child, main p > a[href="/#careful"] { display: inline-block; padding-block: 14px; margin-block: -14px; }
+td > a:only-child, main p > a[href="/#careful"], main p > a[href^="mailto:"] { display: inline-block; padding-block: 14px; margin-block: -14px; }
+/* the line below a mailto link paints over its lower padding (only 40 px took a tap); position:relative lifts the link above it. The other two links already measure 50+ px, so they stay as they are */
+main p > a[href^="mailto:"] { position: relative; }
 footer p:has(> a) { display: flex; flex-wrap: wrap; align-items: center; column-gap: .3em; margin: 0; } footer p > a { display: inline-block; padding-block: 14px; } /* gv8 */
 .toc { margin-top: 20px; padding-block: 4px; } html.langwait main, html.langwait .bar .qlink { visibility: hidden; }
 .toc li { margin: 0; } .toc a { display: block; box-sizing: border-box; min-height: 44px; padding-block: 10px; } /* hv2: each question is one 44 px band, no overlap with its neighbours, the number beside the first line */
@@ -294,7 +296,7 @@ html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
 
     <h2 id="safe" data-i18n="q7">Is it safe, and can it see my cards?</h2>
     <p data-i18n="a6.1">TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader.</p>
-    <p data-i18n="a6.2">It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href="/#careful">How to check it</a></p>
+    <p data-i18n="n.it-goes-online-to-chec.cebage">It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href="/#careful">How to check it</a></p>
 
     <h2 id="play-store" data-i18n="q8">Why is it not on the Play Store?</h2>
     <p data-i18n="n.one-person-makes-and-s.1nyrm85">One person makes and sells TapSwitch, straight from this site. You download the file here. Your phone asks once whether to allow it.</p>
@@ -304,7 +306,7 @@ html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
     <p data-i18n="a8.1">TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing.</p>
 
     <h2 id="new-phone" data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2">What if I get a new phone or reset mine?</h2>
-    <p data-i18n="n.your-code-is-tied-to-o.jljvbt">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new purchase.</p>
+    <p data-i18n="n.your-code-is-tied-to-o.1b7tp3d">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
     <p data-i18n="n.keep-your-unlock-email.3mwa1i">Keep your unlock email. Your code is also under Settings in the app.</p>
 
     <h2 id="every-way" data-i18n="q10">What are all the ways to use an access card and Google Wallet together?</h2>

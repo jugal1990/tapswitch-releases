@@ -133,9 +133,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch tidak boleh membaca nombor kad, pembayaran atau rekod pintu. Ia hanya memilih aplikasi mana yang menjawab pembaca.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Ia hanya menyambung ke internet sekali sehari untuk menyemak kemas kini, dan tiada akaun untuk log masuk. Anda boleh imbas fail ini secara percuma di VirusTotal sebelum memasangnya. <a href=\"/#careful\">Cara menyemaknya</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Ia menyambung ke internet untuk menyemak kemas kini, sekali sehari dan apabila anda membuka “Settings”. Semakan yang sama membaca senarai pendek bertandatangan bagi kod yang telah diganti. Semakan itu tidak menghantar sebarang kod atau Device ID. Tiada akaun untuk log masuk. Anda boleh imbas fail ini secara percuma di VirusTotal sebelum memasangnya. <a href=\"/#careful\">Cara menyemaknya</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch dibuat dan dijual oleh seorang, terus dari laman ini. Anda muat turun fail di sini. Telefon anda akan bertanya sekali sama ada mahu membenarkannya.",
@@ -149,9 +149,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch berharga US$7.35, bayar sekali sahaja. Jika anda tidak membelinya, TapSwitch berhenti bertukar kad apabila tempoh percubaan tamat dan telefon anda kembali seperti asal. Anda tak berhutang apa-apa.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Kod anda terikat pada satu telefon. Ia terus berfungsi selepas kemas kini, dan kod yang sama berfungsi semula jika anda memasang semula TapSwitch. Tetapan semula kilang atau telefon baharu memberi telefon itu Device ID baharu, jadi ia memerlukan kod baharu. Penggantian pertama anda percuma: e-melkan resit anda kepada <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Selepas itu, telefon baharu atau tetapan semula kilang yang seterusnya memerlukan pembelian baharu.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Kod anda terikat pada satu telefon. Ia terus berfungsi selepas kemas kini, dan kod yang sama berfungsi semula jika anda memasang semula TapSwitch. Tetapan semula kilang atau telefon baharu memberi telefon itu Device ID baharu, jadi ia memerlukan kod baharu. Kod ganti percuma setiap kali anda bertukar telefon atau membuat tetapan semula kilang: e-melkan resit anda kepada <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Kod lama berhenti berfungsi sebaik sahaja telefon itu menyambung ke internet dengan TapSwitch versi terkini. Telefon yang menggunakan versi lama, atau yang tidak pernah menyambung ke internet, masih boleh menggunakan kod lamanya. Telefon baharu anda tidak terjejas.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Simpan e-mel buka kunci anda. Kod anda juga ada di bawah “Settings” dalam aplikasi.",
@@ -371,9 +371,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch tidak bisa membaca nomor kartu, pembayaran, atau riwayat pintu. Ia hanya memilih aplikasi mana yang merespons mesin pembaca.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Ia terhubung ke internet sekali sehari untuk mengecek update, dan tidak ada akun yang perlu login. Anda bisa memindai file-nya gratis di VirusTotal sebelum menginstal. <a href=\"/#careful\">Cara mengeceknya</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Ia terhubung ke internet untuk mengecek update, sekali sehari dan saat Anda membuka “Settings”. Pengecekan yang sama membaca daftar singkat bertanda tangan berisi kode yang sudah diganti. Pengecekan itu tidak mengirim kode maupun Device ID. Tidak ada akun yang perlu login. Anda bisa memindai file-nya gratis di VirusTotal sebelum menginstal. <a href=\"/#careful\">Cara mengeceknya</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch dibuat dan dijual oleh satu orang, langsung dari situs ini. Anda mengunduh file-nya di sini. Ponsel Anda akan bertanya sekali apakah boleh menginstalnya.",
@@ -387,9 +387,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch seharga US$7.35, cukup bayar sekali. Kalau Anda tidak membelinya, TapSwitch berhenti memindahkan kartu saat masa percobaan habis dan ponsel Anda kembali seperti semula. Anda tidak berutang apa pun.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Kode Anda terikat ke satu ponsel. Kode ini tetap berfungsi setelah pembaruan, dan kode yang sama berfungsi lagi jika Anda memasang ulang TapSwitch. Reset pabrik atau ponsel baru membuat ponsel mendapat Device ID baru, jadi perlu kode baru. Penggantian pertama Anda gratis: kirim bukti pembayaran Anda lewat email ke <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Setelah itu, ponsel baru atau reset pabrik berikutnya memerlukan pembelian baru.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Kode Anda terikat ke satu ponsel. Kode ini tetap berfungsi setelah pembaruan, dan kode yang sama berfungsi lagi jika Anda memasang ulang TapSwitch. Reset pabrik atau ponsel baru membuat ponsel mendapat Device ID baru, jadi perlu kode baru. Penggantian gratis setiap kali Anda pindah ponsel atau reset pabrik: kirim bukti pembayaran Anda lewat email ke <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Kode lama berhenti berfungsi begitu ponsel itu online dengan TapSwitch versi terbaru. Ponsel dengan versi lama, atau yang tidak pernah online, tetap memakai kode lamanya. Ponsel baru Anda tidak terpengaruh.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Simpan email buka kunci Anda. Kode Anda juga ada di “Settings” di dalam aplikasi.",
@@ -609,9 +609,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch อ่านเลขบัตร การจ่ายเงิน หรือบันทึกการเข้าออกประตูไม่ได้ แค่เลือกว่าแอปไหนจะตอบเครื่องอ่าน",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "แอปออนไลน์วันละครั้งเพื่อเช็กอัปเดต และไม่มีบัญชีให้ต้องล็อกอิน คุณสแกนไฟล์ฟรีบน VirusTotal ก่อนติดตั้งได้ <a href=\"/#careful\">ดูวิธีเช็ก</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "แอปออนไลน์เพื่อเช็กอัปเดต วันละครั้งและตอนที่คุณเปิด “Settings” การเช็กครั้งเดียวกันนี้อ่านรายการรหัสที่ถูกแทนที่แล้วด้วย เป็นรายการสั้น ๆ ที่มีลายเซ็นรับรอง การเช็กนี้ไม่ส่งรหัสหรือ Device ID ไม่มีบัญชีให้ต้องล็อกอิน คุณสแกนไฟล์ฟรีบน VirusTotal ก่อนติดตั้งได้ <a href=\"/#careful\">ดูวิธีเช็ก</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch สร้างและขายโดยคนคนเดียว ผ่านเว็บไซต์นี้โดยตรง คุณดาวน์โหลดไฟล์จากที่นี่ แล้วโทรศัพท์จะถามครั้งเดียวว่าจะอนุญาตหรือไม่",
@@ -625,9 +625,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch ราคา US$7.35 จ่ายครั้งเดียว ถ้าไม่ซื้อ TapSwitch จะหยุดสลับเมื่อหมดช่วงทดลอง และโทรศัพท์จะกลับไปเป็นแบบเดิม คุณไม่ต้องจ่ายอะไร",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "รหัสของคุณผูกกับโทรศัพท์หนึ่งเครื่อง รหัสนี้ใช้ได้ต่อเนื่องแม้มีการอัปเดต และถ้าคุณติดตั้ง TapSwitch ใหม่ ก็ใช้รหัสเดิมได้อีก การรีเซ็ตเป็นค่าโรงงานหรือการเปลี่ยนเครื่องใหม่จะทำให้เครื่องมี Device ID ใหม่ จึงต้องใช้รหัสใหม่ การเปลี่ยนรหัสครั้งแรกฟรี ส่งใบเสร็จของคุณทางอีเมลไปที่ <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a> หลังจากนั้น หากเปลี่ยนเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงานอีก ต้องซื้อใหม่",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "รหัสของคุณผูกกับโทรศัพท์หนึ่งเครื่อง รหัสนี้ใช้ได้ต่อเนื่องแม้มีการอัปเดต และถ้าคุณติดตั้ง TapSwitch ใหม่ ก็ใช้รหัสเดิมได้อีก การรีเซ็ตเป็นค่าโรงงานหรือการเปลี่ยนเครื่องใหม่จะทำให้เครื่องมี Device ID ใหม่ จึงต้องใช้รหัสใหม่ เปลี่ยนรหัสทดแทนได้ฟรีทุกครั้งที่ย้ายเครื่องหรือรีเซ็ตเป็นค่าโรงงาน ส่งใบเสร็จของคุณทางอีเมลไปที่ <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a> รหัสเดิมจะใช้ไม่ได้ทันทีที่เครื่องนั้นออนไลน์ด้วย TapSwitch เวอร์ชันล่าสุด เครื่องที่ใช้เวอร์ชันเก่า หรือเครื่องที่ไม่เคยออนไลน์ จะยังใช้รหัสเดิมได้ ส่วนเครื่องใหม่ของคุณไม่ได้รับผล⁠กระ⁠ทบ",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "เก็บอีเมลปลดล็อกของคุณไว้ รหัสของคุณยังดูได้ใน “Settings” ของแอปด้วย",
@@ -847,9 +847,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch không đọc được số thẻ, giao dịch thanh toán hay lịch sử ra vào cửa. Nó chỉ chọn ứng dụng nào sẽ trả lời đầu đọc.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Mỗi ngày nó kết nối mạng một lần để kiểm tra cập nhật, và không có tài khoản nào phải đăng nhập. Bạn có thể quét tệp miễn phí trên VirusTotal trước khi cài. <a href=\"/#careful\">Cách kiểm tra</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Ứng dụng kết nối mạng để kiểm tra cập nhật, mỗi ngày một lần và khi bạn mở “Settings”. Lần kiểm tra đó cũng đọc một danh sách ngắn có chữ ký về các mã đã được thay. Lần kiểm tra này không gửi mã hay Device ID. Không có tài khoản nào phải đăng nhập. Bạn có thể quét tệp miễn phí trên VirusTotal trước khi cài. <a href=\"/#careful\">Cách kiểm tra</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch do một người làm ra và bán thẳng trên trang này. Bạn tải tệp ở đây. Điện thoại sẽ hỏi một lần có cho phép cài không.",
@@ -863,9 +863,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch có giá US$7.35, trả một lần. Nếu bạn không mua, TapSwitch sẽ ngừng chuyển thẻ khi hết thời gian dùng thử và điện thoại trở lại như cũ. Bạn không mất gì cả.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Mã của bạn gắn với một chiếc điện thoại. Mã vẫn dùng được sau các lần cập nhật, và chính mã đó dùng lại được nếu bạn cài lại TapSwitch. Khôi phục cài đặt gốc hoặc đổi điện thoại mới sẽ cho điện thoại một Device ID mới, nên cần mã mới. Lần thay thế đầu tiên của bạn miễn phí: hãy gửi email kèm biên lai đến <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Sau đó, đổi sang điện thoại mới hoặc khôi phục cài đặt gốc thêm lần nữa thì cần mua mới.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Mã của bạn gắn với một chiếc điện thoại. Mã vẫn dùng được sau các lần cập nhật, và chính mã đó dùng lại được nếu bạn cài lại TapSwitch. Khôi phục cài đặt gốc hoặc đổi điện thoại mới sẽ cho điện thoại một Device ID mới, nên cần mã mới. Mã thay thế miễn phí mỗi lần bạn đổi điện thoại hoặc khôi phục cài đặt gốc: hãy gửi email kèm biên lai đến <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Mã cũ ngừng hoạt động ngay khi điện thoại đó kết nối mạng với phiên bản TapSwitch mới nhất. Điện thoại dùng phiên bản cũ, hoặc không bao giờ kết nối mạng, vẫn dùng được mã cũ. Điện thoại mới của bạn không bị ảnh hưởng.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Hãy giữ email mở khóa của bạn. Mã của bạn cũng nằm trong “Settings” của ứng dụng.",
@@ -1085,9 +1085,9 @@ if (window.TSLang) TSLang.add({
    "t": "Hindi nababasa ng TapSwitch ang card number, mga bayad, o mga log ng pinto. Pinipili lang nito kung aling app ang sasagot sa reader.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Nag-o-online ito isang beses sa isang araw para mag-check ng update, at walang account na kailangang i-sign in. Puwede mong i-scan nang libre ang file sa VirusTotal bago mo i-install. <a href=\"/#careful\">Paano ito i-check</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Nag-o-online ito para mag-check ng update, isang beses sa isang araw at kapag binuksan mo ang Settings. Binabasa rin ng parehong check ang maikling signed list ng mga napalitang code. Hindi nagpapadala ng code o Device ID ang check na iyon. Walang account na kailangang i-sign in. Puwede mong i-scan nang libre ang file sa VirusTotal bago mo i-install. <a href=\"/#careful\">Paano ito i-check</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "Isang tao lang ang gumagawa at nagbebenta ng TapSwitch, direkta mula sa site na ito. Dito mo ida-download ang file. Itatanong ng phone mo nang isang beses kung papayagan ito.",
@@ -1101,9 +1101,9 @@ if (window.TSLang) TSLang.add({
    "t": "US$7.35 ang TapSwitch, isang beses lang babayaran. Kung hindi mo ito bibilhin, titigil sa pag-switch ang TapSwitch pagkatapos ng trial at babalik sa dati ang phone mo. Wala kang babayaran.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Nakatali sa isang phone ang code mo. Patuloy itong gumagana kahit may update, at gagana ulit ang parehong code kung muli mong i-install ang TapSwitch. Kapag nag-factory reset o nagpalit ng bagong phone, magkakaroon ang phone ng bagong Device ID, kaya kailangan nito ng bagong code. Libre ang una mong kapalit: i‑email ang resibo mo sa <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Pagkatapos nito, kailangan na ng bagong bili kapag nagpalit ka ng phone o nag-factory reset ulit.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Nakatali sa isang phone ang code mo. Patuloy itong gumagana kahit may update, at gagana ulit ang parehong code kung muli mong i-install ang TapSwitch. Kapag nag-factory reset o nagpalit ng bagong phone, magkakaroon ang phone ng bagong Device ID, kaya kailangan nito ng bagong code. Libre ang kapalit sa bawat paglipat o factory reset mo: i-email ang resibo mo sa <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Titigil gumana ang lumang code kapag nag-online na ang phone na iyon gamit ang pinakabagong TapSwitch. Ang phone na nasa lumang bersyon, o hindi kailanman nag-o-online, ay patuloy na gagamit ng lumang code nito. Hindi apektado ang bago mong phone.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Itago ang unlock email mo. Makikita rin ang code mo sa Settings sa loob ng app.",
@@ -1323,9 +1323,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch 读不到卡号、付款记录或门禁记录，只负责决定由哪个应用来回应读卡器。",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "它每天联网一次检查更新，也不需要登录任何账号。安装前，你可以先在 VirusTotal 上免费扫描文件。<a href=\"/#careful\">怎么检查</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "它会联网检查更新，每天一次，打开“Settings”时也会检查。同一次检查还会读取一份带签名的简短名单，里面是已被更换的解锁码。这次检查不会发送解锁码，也不会发送 Device ID。不需要登录任何账号。安装前，你可以先在 VirusTotal 上免费扫描文件。<a href=\"/#careful\">怎么检查</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch 由一个人开发和销售，直接在这个网站上卖。你在这里下载文件，手机会问一次是否允许安装。",
@@ -1339,9 +1339,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch 售价 US$7.35，一次付清。如果你不买，试用期结束后 TapSwitch 就停止切换，手机恢复原来的样子，你什么都不用付。",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "你的解锁码只绑定一部手机。更新后它照常有效，重新安装 TapSwitch 后同一个解锁码也能再次使用。恢复出厂设置或换新手机后，手机会有新的 Device ID，所以需要新的解锁码。第一次更换免费：请把收据发邮件到 <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>。之后再换新手机或再次恢复出厂设置，就需要重新购买。",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "你的解锁码只绑定一部手机。更新后它照常有效，重新安装 TapSwitch 后同一个解锁码也能再次使用。恢复出厂设置或换新手机后，手机会有新的 Device ID，所以需要新的解锁码。每次换手机或恢复出厂设置，更换解锁码都是免费的：请把收据发邮件到 <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠。旧解锁码会在那部手机用最新版 TapSwitch 联网后失效。使用旧版本的手机，或者一直不联网的手机，旧解锁码仍然有效。你的新手机不会受到影响。",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "请保存好解锁邮件。解锁码也可以在应用的“Settings”里找到。",
@@ -1561,9 +1561,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch no puede leer números de tarjeta, pagos ni registros de acceso. Solo elige qué app responde al lector.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Se conecta una vez al día para buscar actualizaciones, y no hay ninguna cuenta en la que iniciar sesión. Puedes analizar el archivo gratis en VirusTotal antes de instalarlo. <a href=\"/#careful\">Cómo revisarlo</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Se conecta para buscar actualizaciones, una vez al día y cuando abres “Settings”. La misma revisión lee una lista corta y firmada de códigos reemplazados. Esa revisión no envía ni el código ni el Device ID. No hay ninguna cuenta en la que iniciar sesión. Puedes analizar el archivo gratis en VirusTotal antes de instalarlo. <a href=\"/#careful\">Cómo revisarlo</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "Una sola persona hace y vende TapSwitch, directamente desde este sitio. Descargas el archivo aquí. Tu celular te pregunta una vez si quieres permitirlo.",
@@ -1577,9 +1577,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch cuesta US$7.35 en un solo pago. Si no la compras, TapSwitch deja de cambiar de tarjeta cuando termina la prueba y tu celular vuelve a funcionar como antes. No debes nada.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Tu código está ligado a un solo celular. Sigue funcionando tras las actualizaciones, y el mismo código vuelve a funcionar si reinstalas TapSwitch. Un restablecimiento de fábrica o un celular nuevo le da al celular un Device ID nuevo, así que necesita un código nuevo. Tu primer reemplazo es gratis: envía tu recibo por correo a <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Después de eso, un celular nuevo u otro restablecimiento de fábrica requiere una compra nueva.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Tu código está ligado a un solo celular. Sigue funcionando tras las actualizaciones, y el mismo código vuelve a funcionar si reinstalas TapSwitch. Un restablecimiento de fábrica o un celular nuevo le da al celular un Device ID nuevo, así que necesita un código nuevo. El reemplazo es gratis cada vez que cambies de celular o lo restablezcas de fábrica: envía tu recibo por correo a <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. El código anterior deja de funcionar cuando ese celular se conecta a internet con la última versión de TapSwitch. Un celular con una versión anterior, o que nunca se conecta, conserva su código anterior. Tu celular nuevo nunca se ve afectado.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Guarda tu correo de desbloqueo. Tu código también está en “Settings”, dentro de la app.",
@@ -1799,9 +1799,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch nie może odczytać numerów kart, płatności ani historii wejść. Wybiera tylko, która aplikacja odpowiada czytnikowi.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Raz dziennie łączy się z internetem, żeby sprawdzić aktualizacje, i nie ma konta, do którego trzeba się logować. Przed instalacją możesz za darmo przeskanować plik w VirusTotal. <a href=\"/#careful\">Jak to sprawdzić</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Łączy się z internetem, żeby sprawdzić aktualizacje: raz dziennie i po otwarciu „Settings”. Ta sama kontrola odczytuje krótką, podpisaną listę wymienionych kodów. Ta kontrola nie wysyła żadnego kodu ani Device ID. Nie ma żadnego konta, do którego trzeba się logować. Przed instalacją możesz za darmo przeskanować plik w VirusTotal. <a href=\"/#careful\">Jak to sprawdzić</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch tworzy i sprzedaje jedna osoba, bezpośrednio na tej stronie. Pobierasz plik stąd. Telefon raz zapyta, czy na to zezwolić.",
@@ -1815,9 +1815,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch kosztuje US$7.35, płatne jednorazowo. Jeśli jej nie kupisz, po zakończeniu okresu próbnego TapSwitch przestaje przełączać karty, a telefon wraca do poprzednich ustawień. Nic nie płacisz.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Twój kod jest przypisany do jednego telefonu. Działa po aktualizacjach, a ten sam kod zadziała ponownie po ponownym zainstalowaniu TapSwitch. Reset do ustawień fabrycznych lub nowy telefon nadaje telefonowi nowy Device ID, więc potrzebny jest nowy kod. Pierwsza wymiana jest bezpłatna: wyślij potwierdzenie zakupu e-mailem na adres <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Później nowy telefon albo kolejny reset do ustawień fabrycznych wymaga nowego zakupu.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Twój kod jest przypisany do jednego telefonu. Działa po aktualizacjach, a ten sam kod zadziała ponownie po ponownym zainstalowaniu TapSwitch. Reset do ustawień fabrycznych lub nowy telefon nadaje telefonowi nowy Device ID, więc potrzebny jest nowy kod. Wymiana jest bezpłatna za każdym razem, gdy zmieniasz telefon lub robisz reset do ustawień fabrycznych: wyślij potwierdzenie zakupu e-mailem na adres <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Stary kod przestaje działać, gdy ten telefon połączy się z internetem w najnowszej wersji TapSwitch. Telefon ze starszą wersją albo taki, który nigdy nie łączy się z internetem, zachowuje stary kod. Na nowy telefon nie ma to żadnego wpływu.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Zachowaj e-mail z kodem odblokowującym. Kod znajdziesz też w „Settings” w aplikacji.",
@@ -2037,9 +2037,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch nemůže číst čísla karet, platby ani záznamy o vstupech. Jen vybírá, která aplikace odpoví čtečce.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Jednou denně se připojí k internetu kvůli aktualizacím a nemá žádný účet, do kterého byste se přihlašovali. Před instalací si soubor můžete zdarma zkontrolovat na VirusTotal. <a href=\"/#careful\">Jak to ověřit</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Připojuje se k internetu kvůli aktualizacím, jednou denně a když otevřete „Settings“. Stejná kontrola čte krátký podepsaný seznam nahrazených kódů. Tato kontrola neodesílá žádný kód ani Device ID. Nemá žádný účet, do kterého byste se přihlašovali. Před instalací si soubor můžete zdarma zkontrolovat na VirusTotal. <a href=\"/#careful\">Jak to ověřit</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch vytváří a prodává jeden člověk, přímo z tohoto webu. Soubor si stáhnete tady. Telefon se jednou zeptá, jestli ho povolit.",
@@ -2053,9 +2053,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch stojí US$7.35 jednorázově. Pokud ji nekoupíte, po skončení zkušební doby TapSwitch přestane přepínat a telefon se vrátí do původního stavu. Nic nedlužíte.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Váš kód je vázaný na jeden telefon. Po aktualizacích dál funguje a stejný kód znovu funguje i po opětovné instalaci aplikace TapSwitch. Obnovení továrního nastavení nebo nový telefon dá telefonu nové Device ID, takže je potřeba nový kód. První náhrada je zdarma: pošlete e-mailem doklad o koupi na <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. Potom už nový telefon nebo další obnovení továrního nastavení vyžaduje novou koupi.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Váš kód je vázaný na jeden telefon. Po aktualizacích dál funguje a stejný kód znovu funguje i po opětovné instalaci aplikace TapSwitch. Obnovení továrního nastavení nebo nový telefon dá telefonu nové Device ID, takže je potřeba nový kód. Náhrada je zdarma při každé výměně telefonu nebo obnovení továrního nastavení: pošlete e-mailem doklad o koupi na <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Starý kód přestane fungovat, jakmile se ten telefon připojí k internetu s nejnovější verzí TapSwitch. Telefon se starší verzí nebo takový, který se nikdy nepřipojí, si starý kód ponechá. Vašeho nového telefonu se to nikdy netýká.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Uschovejte si e-mail s odemykacím kódem. Kód najdete také v „Settings“ v aplikaci.",
@@ -2275,9 +2275,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch не может читать номера карт, платежи или историю открытия дверей. Он только выбирает, какое приложение ответит считывателю.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "Раз в день он выходит в интернет, чтобы проверить обновления, а учётной записи для входа нет. Перед установкой файл можно бесплатно проверить на VirusTotal. <a href=\"/#careful\">Как это сделать</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "Он выходит в интернет, чтобы проверить обновления: раз в день и когда вы открываете «Settings». Та же проверка читает короткий подписанный список заменённых кодов. Эта проверка не отправляет ни код, ни Device ID. Учётной записи для входа нет. Перед установкой файл можно бесплатно проверить на VirusTotal. <a href=\"/#careful\">Как это сделать</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "TapSwitch создаёт и продаёт один человек, прямо с этого сайта. Вы скачиваете файл здесь. Телефон один раз спросит, разрешить ли установку.",
@@ -2291,9 +2291,9 @@ if (window.TSLang) TSLang.add({
    "t": "TapSwitch стоит US$7.35, оплата один раз. Если вы его не купите, после пробного периода TapSwitch перестанет переключать карты, и телефон вернётся к прежним настройкам. Вы ничего не должны.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "Ваш код привязан к одному телефону. Он продолжает работать после обновлений, и тот же код снова подойдёт, если вы переустановите TapSwitch. После сброса до заводских настроек или на новом телефоне у устройства появляется новый Device ID, поэтому нужен новый код. Первая замена бесплатна: отправьте чек на <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. После этого новый телефон или ещё один сброс до заводских настроек потребует новой покупки.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "Ваш код привязан к одному телефону. Он продолжает работать после обновлений, и тот же код снова подойдёт, если вы переустановите TapSwitch. После сброса до заводских настроек или на новом телефоне у устройства появляется новый Device ID, поэтому нужен новый код. Замена бесплатна каждый раз, когда вы меняете телефон или делаете сброс до заводских настроек: отправьте чек на <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. Старый код перестанет работать, как только этот телефон выйдет в интернет с последней версией TapSwitch. Телефон со старой версией или тот, что никогда не выходит в интернет, сохраняет старый код. Новый телефон это никак не затрагивает.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "Сохраните письмо с кодом разблокировки. Код также есть в «Settings» внутри приложения.",
@@ -2513,9 +2513,9 @@ if (window.TSLang) TSLang.add({
    "t": "لا يستطيع TapSwitch قراءة أرقام البطاقات أو المدفوعات أو سجلات فتح الأبواب. كل ما يفعله هو اختيار التطبيق الذي يستجيب للقارئ.",
    "en": "TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader."
   },
-  "a6.2": {
-   "t": "يتصل بالإنترنت مرة واحدة يوميًا للبحث عن تحديثات، ولا يوجد حساب لتسجيل الدخول إليه. ويمكنك فحص الملف مجانًا على VirusTotal قبل تثبيته. <a href=\"/#careful\">كيف تفحصه</a>",
-   "en": "It goes online once a day to check for updates, and there is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
+  "n.it-goes-online-to-chec.cebage": {
+   "t": "يتصل بالإنترنت للبحث عن تحديثات، مرة واحدة يوميًا وعند فتح «Settings». ويقرأ الفحص نفسه قائمة قصيرة موقّعة بالرموز التي جرى استبدالها. ولا يرسل هذا الفحص أي رمز ولا Device ID. ولا يوجد حساب لتسجيل الدخول إليه. ويمكنك فحص الملف مجانًا على VirusTotal قبل تثبيته. <a href=\"/#careful\">كيف تفحصه</a>",
+   "en": "It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href=\"/#careful\">How to check it</a>"
   },
   "n.one-person-makes-and-s.1nyrm85": {
    "t": "يصنع TapSwitch ويبيعه شخص واحد، من هذا الموقع مباشرة. تنزّل الملف من هنا. ويسألك هاتفك مرة واحدة إن كنت تسمح به.",
@@ -2529,9 +2529,9 @@ if (window.TSLang) TSLang.add({
    "t": "سعر TapSwitch هو US$7.35، تدفعه مرة واحدة. وإذا لم تشترِه، يتوقف TapSwitch عن التبديل عند انتهاء التجربة ويعود هاتفك كما كان. ولن تدفع شيئًا.",
    "en": "TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing."
   },
-  "n.your-code-is-tied-to-o.jljvbt": {
-   "t": "رمزك مرتبط بهاتف واحد. يستمر في العمل بعد التحديثات، ويعمل الرمز نفسه من جديد إذا أعدت تثبيت TapSwitch. إعادة ضبط المصنع أو الهاتف الجديد تعطي الهاتف Device ID جديدًا، لذلك يحتاج إلى رمز جديد. الاستبدال الأول مجاني: أرسل إيصالك بالبريد الإلكتروني إلى <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. بعد ذلك، يتطلب الهاتف الجديد أو إعادة ضبط مصنع أخرى عملية شراء جديدة.",
-   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new&nbsp;purchase."
+  "n.your-code-is-tied-to-o.1b7tp3d": {
+   "t": "رمزك مرتبط بهاتف واحد. يستمر في العمل بعد التحديثات، ويعمل الرمز نفسه من جديد إذا أعدت تثبيت TapSwitch. إعادة ضبط المصنع أو الهاتف الجديد تعطي الهاتف Device ID جديدًا، لذلك يحتاج إلى رمز جديد. الاستبدال مجاني في كل مرة تنتقل فيها إلى هاتف جديد أو تعيد ضبط المصنع: أرسل إيصالك بالبريد الإلكتروني إلى <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>⁠. يتوقف الرمز القديم عن العمل بمجرد أن يتصل ذلك الهاتف بالإنترنت بأحدث إصدار من TapSwitch. الهاتف الذي يعمل بإصدار أقدم، أو الذي لا يتصل بالإنترنت أبدًا، يحتفظ برمزه القديم. أما هاتفك الجديد فلا يتأثر أبدًا.",
+   "en": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href=\"mailto:hello@tapswitch.fyi\">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never&nbsp;affected."
   },
   "n.keep-your-unlock-email.3mwa1i": {
    "t": "احتفظ بالبريد الإلكتروني الذي وصلك فيه الرمز. الرمز موجود أيضًا في «Settings» داخل التطبيق.",

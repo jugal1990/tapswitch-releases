@@ -73,9 +73,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Semua kemas kini akan datang percuma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Kekal milik anda pada telefon itu.</b>Ia meliputi telefon tempat anda membelinya, selagi anda terus menggunakannya. Telefon baharu atau tetapan semula kilang? Kod ganti pertama anda percuma.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Kekal milik anda pada telefon itu.</b>Tukar ke telefon baharu atau buat tetapan semula kilang? Anda dapat kod ganti percuma, dan kod lama akan berhenti berfungsi.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -89,21 +89,17 @@ if (window.TSLang) TSLang.add({
    "t": "Apa yang baharu",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dua aplikasi yang sebelum ini kekal kecil kini dibuka dalam skrin penuh, dan FloatAway bermula lebih cepat selepas telefon dimulakan semula.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Kod ganti percuma setiap kali anda bertukar ke telefon baharu atau set semula telefon anda.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka kini sentiasa dibuka dalam skrin penuh.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "E-melkan resit anda kepada hello@tapswitch.fyi untuk mendapatkannya.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Calendar dibuka dalam skrin penuh walaupun ia sudah terbuka di latar belakang.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Selepas telefon dimulakan semula, FloatAway bermula lebih cepat, jadi aplikasi sidebar anda dibuka dalam skrin penuh lebih awal.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kod pada telefon lama anda berhenti berfungsi sebaik sahaja telefon itu dikemas kini.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Aplikasi sidebar, seperti yang anda jangkakan",
@@ -269,9 +265,9 @@ if (window.TSLang) TSLang.add({
    "t": "Apabila anda menambah folder, ia mengetik Edit untuk anda. Ia hanya melihat kedudukan butang, tidak pernah membaca apa-apa perkataan.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Tiada akaun untuk log masuk.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Semakan yang sama membaca senarai pendek bertandatangan bagi kod yang telah diganti. Ia tidak menghantar sebarang kod atau Device ID. Tiada akaun untuk log masuk.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Ia tidak boleh membaca mesej, fail atau apa-apa perkataan pada skrin anda.",
@@ -475,9 +471,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Semua update berikutnya gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Tetap milik Anda di ponsel itu.</b>Berlaku untuk ponsel tempat Anda membelinya, selama Anda masih memakainya. Ganti ponsel atau reset pabrik? Kode pengganti pertama Anda gratis.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Tetap milik Anda di ponsel itu.</b>Ganti ponsel atau reset pabrik? Anda mendapat kode pengganti gratis, dan kode lama berhenti berfungsi.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -491,21 +487,17 @@ if (window.TSLang) TSLang.add({
    "t": "Yang baru",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dua aplikasi yang tadinya tetap kecil kini terbuka dalam layar penuh, dan FloatAway mulai lebih cepat setelah ponsel dinyalakan ulang.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Kode pengganti gratis setiap kali Anda pindah ke ponsel baru atau mereset ponsel.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka kini selalu terbuka di layar penuh.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Kirim bukti pembayaran Anda lewat email ke hello@tapswitch.fyi untuk mendapatkannya.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Calendar terbuka dalam layar penuh meski sudah terbuka di latar belakang.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Setelah ponsel dinyalakan ulang, FloatAway mulai lebih cepat, sehingga aplikasi sidebar Anda terbuka dalam layar penuh lebih awal.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kode di ponsel lama Anda berhenti berfungsi begitu ponsel itu diperbarui.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Aplikasi sidebar, persis seperti yang Anda harapkan",
@@ -671,9 +663,9 @@ if (window.TSLang) TSLang.add({
    "t": "Saat Anda menambahkan folder, ia mengetuk Edit untuk Anda. Ia hanya melihat posisi tombol, tidak pernah membaca tulisan apa pun.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Tidak ada akun yang perlu login.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Pengecekan yang sama membaca daftar singkat bertanda tangan berisi kode yang sudah diganti. Pengecekan ini tidak mengirim kode maupun Device ID. Tidak ada akun yang perlu login.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Ia tidak bisa membaca pesan, file, atau tulisan apa pun di layar Anda.",
@@ -877,9 +869,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>อัปเดตครั้งต่อไปฟรีทั้งหมด</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ใช้ได้บนเครื่องที่คุณซื้อ นานเท่าที่คุณยังใช้เครื่องนั้นอยู่ เปลี่ยนเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงาน? รหัสทดแทนครั้งแรก⁠ฟรี",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ย้ายไปเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงาน? คุณจะได้รหัสทดแทนฟรี และรหัสเดิมจะใช้ไม่ได้⁠อีก",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "ดูทุกเวอร์ชันบน GitHub",
@@ -893,21 +885,17 @@ if (window.TSLang) TSLang.add({
    "t": "มีอะไรใหม่",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "แอปสองตัวที่เคยเปิดเป็นหน้าต่างเล็กตอนนี้เปิดเต็มจอแล้ว และ FloatAway เริ่มทำงานเร็วขึ้นหลังรีสตาร์ทโทรศัพท์",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "รับรหัสทดแทนฟรีทุกครั้งที่ย้ายไปใช้เครื่องใหม่หรือรีเซ็ต⁠เครื่อง",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "ตอนนี้ Smart Banka เปิดเต็มจอทุกครั้ง",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "ส่งใบเสร็จของคุณทางอีเมลไปที่ hello@tapswitch.fyi เพื่อรับ⁠รหัส",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Calendar เปิดเต็มจอแม้ว่าแอปจะเปิดค้างอยู่ในพื้นหลังแล้วก็ตาม",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "หลังรีสตาร์ทโทรศัพท์ FloatAway เริ่มทำงานเร็วขึ้น แอปในแถบด้านข้างจึงเปิดเต็มจอได้เร็วกว่าเดิม",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "รหัสในเครื่องเก่าของคุณจะใช้ไม่ได้ทันทีที่เครื่องนั้น⁠อัปเดต",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "แอปในแถบด้านข้าง ทำงานอย่างที่คุณคาดหวัง",
@@ -1073,9 +1061,9 @@ if (window.TSLang) TSLang.add({
    "t": "ตอนที่คุณเพิ่มโฟลเดอร์ แอปจะแตะแก้ไขให้เอง แอปเห็นแค่ตำแหน่งของปุ่ม ไม่เห็นข้อความใด ๆ เลย",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "ไม่มีบัญชีให้ต้องล็อกอิน",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "การเช็กครั้งเดียวกันนี้อ่านรายการรหัสที่ถูกแทนที่แล้วด้วย เป็นรายการสั้น ๆ ที่มีลายเซ็นรับรอง การเช็กนี้ไม่ส่งรหัสหรือ Device ID ไม่มีบัญชีให้ต้องล็อกอิน",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "อ่านข้อความแชต ไฟล์ หรือตัวหนังสือใด ๆ บนหน้าจอไม่ได้",
@@ -1279,9 +1267,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Cập nhật sau này đều miễn phí.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Áp dụng cho điện thoại mà bạn mua ứng dụng trên đó, bạn dùng bao lâu cũng được. Đổi điện thoại mới hoặc khôi phục cài đặt gốc? Mã thay thế đầu tiên của bạn miễn phí.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Đổi sang điện thoại mới hoặc khôi phục cài đặt gốc? Bạn nhận được mã thay thế miễn phí, còn mã cũ sẽ ngừng hoạt động.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Xem mọi phiên bản trên GitHub",
@@ -1295,21 +1283,17 @@ if (window.TSLang) TSLang.add({
    "t": "Có gì mới",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Hai ứng dụng trước đây vẫn mở ở cửa sổ nhỏ nay mở toàn màn hình, và FloatAway khởi động sớm hơn sau khi khởi động lại điện thoại.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Mã thay thế miễn phí mỗi lần bạn đổi sang điện thoại mới hoặc đặt lại máy.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka nay luôn mở toàn màn hình.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Gửi email kèm biên lai đến hello@tapswitch.fyi để nhận mã.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Calendar mở toàn màn hình ngay cả khi ứng dụng đã mở sẵn trong nền.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Sau khi khởi động lại điện thoại, FloatAway khởi động sớm hơn, nên các ứng dụng trên thanh bên mở toàn màn hình sớm hơn.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Mã trên điện thoại cũ của bạn ngừng hoạt động khi điện thoại đó cập nhật.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Ứng dụng trên thanh bên, đúng như bạn mong đợi",
@@ -1475,9 +1459,9 @@ if (window.TSLang) TSLang.add({
    "t": "Khi bạn thêm thư mục, nó chạm Chỉnh sửa giúp bạn. Nó chỉ thấy vị trí các nút, không bao giờ đọc chữ.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Không có tài khoản nào phải đăng nhập.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Lần kiểm tra này cũng đọc một danh sách ngắn có chữ ký về các mã đã được thay. Nó không gửi mã hay Device ID. Không có tài khoản nào phải đăng nhập.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Nó không đọc được tin nhắn, tệp hay bất kỳ chữ nào trên màn hình.",
@@ -1681,9 +1665,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Libre ang lahat ng susunod na update.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Sakop nito ang phone na pinagbilhan mo, hangga't ginagamit mo ito. Bagong phone o factory reset? Libre ang una mong kapalit na code.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Lilipat sa bagong phone o mag-factory reset? Makakakuha ka ng libreng kapalit na code, at hihinto nang gumana ang lumang code.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Lahat ng bersyon sa GitHub",
@@ -1697,21 +1681,17 @@ if (window.TSLang) TSLang.add({
    "t": "Ano'ng bago",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dalawang app na dating nananatiling maliit ay bumubukas na ngayon sa buong screen, at mas mabilis nang nagsisimula ang FloatAway pagkatapos i-restart ang telepono.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Libreng kapalit na code sa bawat paglipat sa bagong phone o pag-reset ng phone.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Full screen na ngayon ang Smart Banka tuwing bubuksan.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "I-email ang resibo mo sa hello@tapswitch.fyi para makuha ito.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Bumubukas sa buong screen ang Google Calendar kahit nakabukas na ito sa background.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Pagkatapos i-restart ang telepono, mas mabilis nang nagsisimula ang FloatAway, kaya mas maaga nang bumubukas sa buong screen ang mga app sa sidebar mo.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Hihinto sa paggana ang code sa luma mong phone kapag na-update na ang phone na iyon.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Mga app sa sidebar, gaya ng inaasahan mo",
@@ -1877,9 +1857,9 @@ if (window.TSLang) TSLang.add({
    "t": "Kapag nagdagdag ka ng folder, ito na ang magta-tap ng Edit para sa iyo. Nakikita nito kung nasaan ang mga button, pero hindi kailanman ang anumang salita.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Walang account na kailangang i-sign in.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Binabasa rin ng parehong check ang maikling signed list ng mga napalitang code. Hindi ito nagpapadala ng code o Device ID. Walang account na kailangang i-sign in.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Hindi nito nababasa ang mga message o file mo, o anumang salita sa screen.",
@@ -2083,9 +2063,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>以后的更新全部免费。</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>这部手机上永久有效。</b>对你购买时用的那部手机有效，只要你还在用。换新手机或恢复出厂设置？第一次补发解锁码免⁠费。",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>这部手机上永久有效。</b>换新手机或恢复出厂设置？你可以免费获得补发的解锁码，旧解锁码则⁠会⁠失⁠效。",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "GitHub 上的全部版本",
@@ -2099,21 +2079,17 @@ if (window.TSLang) TSLang.add({
    "t": "更新内容",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "两个此前一直以小窗打开的应用现在会全屏打开，手机重启后 FloatAway 也会更早启动。",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "每次换新手机或恢复出厂设置，都可以免费获得补发的解⁠锁⁠码⁠。",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka 现在每次都会全屏打开。",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "把收据发邮件到 hello@tapswitch.fyi，就能⁠领⁠取⁠。",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "即使 Google 日历已在后台打开，也会以全屏打开。",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "手机重启后 FloatAway 会更早启动，侧边栏里的应用也就能更早全屏打开。",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "旧手机上的解⁠锁⁠码，会在那部手机更新后⁠失⁠效⁠。",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "侧边栏应用，本该如此",
@@ -2279,9 +2255,9 @@ if (window.TSLang) TSLang.add({
    "t": "添加文件夹时，它会替你点编辑。它只看按钮在哪里，从不读取任何文字。",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "不需要登录任何账号。",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "同一次检查还会读取一份带签名的简短名单，里面是已被更换的解锁码。它不会发送解锁码，也不会发送 Device ID。不需要登录任⁠何⁠账⁠号。",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "它读不到你的消息、文件或屏幕上的任何文字。",
@@ -2485,9 +2461,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Todas las actualizaciones futuras son gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Tuya para siempre en ese celular.</b>Cubre el celular donde la compras, mientras lo sigas usando. ¿Celular nuevo o restablecimiento de fábrica? Tu primer código de reemplazo es gratis.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Tuya para siempre en ese celular.</b>¿Celular nuevo o restablecimiento de fábrica? Recibes un código de reemplazo gratis, y el código anterior deja de funcionar.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Todas las versiones en GitHub",
@@ -2501,21 +2477,17 @@ if (window.TSLang) TSLang.add({
    "t": "Novedades",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dos apps que se quedaban en ventana pequeña ahora se abren en pantalla completa, y FloatAway arranca antes tras reiniciar el teléfono.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Código de reemplazo gratis cada vez que cambias de celular o lo restableces.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka ahora se abre siempre en pantalla completa.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Envía tu recibo por correo a hello@tapswitch.fyi para obtenerlo.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Calendar se abre en pantalla completa incluso si ya estaba abierto en segundo plano.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Tras reiniciar el teléfono, FloatAway arranca antes, así que tus apps de la barra lateral se abren en pantalla completa más pronto.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "El código de tu celular anterior deja de funcionar en cuanto ese celular se actualiza.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Las apps de la barra lateral, como esperabas",
@@ -2681,9 +2653,9 @@ if (window.TSLang) TSLang.add({
    "t": "Cuando agregas una carpeta, toca Editar por ti. Ve dónde están los botones, nunca ningún texto.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "No hay ninguna cuenta en la que iniciar sesión.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "La misma revisión lee una lista corta y firmada de códigos reemplazados. No envía ni el código ni el Device ID. No hay ninguna cuenta en la que iniciar sesión.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "No puede leer tus mensajes, tus archivos ni ningún texto en pantalla.",
@@ -2887,9 +2859,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Wszystkie przyszłe aktualizacje za darmo.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Obejmuje telefon, na którym ją kupisz, dopóki z niego korzystasz. Nowy telefon albo reset do ustawień fabrycznych? Pierwszy kod zastępczy dostajesz za darmo.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Nowy telefon albo reset do ustawień fabrycznych? Dostajesz bezpłatny kod zastępczy, a stary kod przestaje działać.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Wszystkie wersje na GitHubie",
@@ -2903,21 +2875,17 @@ if (window.TSLang) TSLang.add({
    "t": "Nowości",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dwie aplikacje, które otwierały się w małym oknie, teraz otwierają się na pełnym ekranie, a FloatAway startuje szybciej po ponownym uruchomieniu telefonu.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Bezpłatny kod zastępczy przy każdej zmianie telefonu lub jego zresetowaniu.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka teraz zawsze otwiera się na pełnym ekranie.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Wyślij potwierdzenie zakupu e-mailem na adres hello@tapswitch.fyi, aby go otrzymać.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Kalendarz Google otwiera się na pełnym ekranie, nawet jeśli był już otwarty w tle.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Po ponownym uruchomieniu telefonu FloatAway startuje szybciej, więc aplikacje z paska bocznego wcześniej otwierają się na pełnym ekranie.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kod na starym telefonie przestaje działać, gdy ten telefon się zaktualizuje.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Aplikacje z paska bocznego działają tak, jak się spodziewasz",
@@ -3083,9 +3051,9 @@ if (window.TSLang) TSLang.add({
    "t": "Gdy dodajesz folder, stuka za Ciebie w przycisk Edytuj. Widzi, gdzie są przyciski, nigdy żadnego tekstu.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Nie ma żadnego konta, do którego trzeba się logować.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Ta sama kontrola odczytuje krótką, podpisaną listę wymienionych kodów. Nie wysyła żadnego kodu ani Device ID. Nie ma żadnego konta, do którego trzeba się logować.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Nie może odczytać Twoich wiadomości, plików ani żadnego tekstu na ekranie.",
@@ -3289,9 +3257,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Každá další aktualizace zdarma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Ve vašem telefonu navždy.</b>Platí pro telefon, na kterém aplikaci koupíte, dokud ho používáte. Nový telefon nebo obnovení továrního nastavení? První náhradní kód máte zdarma.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Ve vašem telefonu navždy.</b>Nový telefon nebo obnovení továrního nastavení? Náhradní kód dostanete zdarma a starý kód přestane fungovat.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Všechny verze na GitHubu",
@@ -3305,21 +3273,17 @@ if (window.TSLang) TSLang.add({
    "t": "Novinky",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Dvě aplikace, které zůstávaly v malém okně, se teď otevírají na celou obrazovku a FloatAway se po restartu telefonu spouští dřív.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Náhradní kód zdarma při každé výměně telefonu nebo jeho resetu.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka se teď vždy otevře přes celou obrazovku.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Pošlete e-mailem doklad o koupi na hello@tapswitch.fyi, abyste ho získali.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Kalendář Google se otevře na celou obrazovku, i když už byl otevřený na pozadí.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "Po restartu telefonu se FloatAway spustí dřív, takže se aplikace z postranního panelu otevírají na celou obrazovku dřív.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kód ve starém telefonu přestane fungovat, jakmile se tento telefon aktualizuje.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Aplikace z postranního panelu tak, jak jste čekali",
@@ -3485,9 +3449,9 @@ if (window.TSLang) TSLang.add({
    "t": "Když přidáváte složku, klepne za vás na Upravit. Vidí, kde jsou tlačítka, nikdy žádný text.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Nemá žádný účet, do kterého byste se přihlašovali.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Stejná kontrola čte krátký podepsaný seznam nahrazených kódů. Neodesílá žádný kód ani Device ID. Nemá žádný účet, do kterého byste se přihlašovali.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Nemůže číst vaše zprávy, soubory ani žádný text na obrazovce.",
@@ -3691,9 +3655,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Все обновления бесплатны.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Навсегда на этом телефоне.</b>Покупка действует на телефоне, на котором вы её сделали, пока вы им пользуетесь. Новый телефон или сброс до заводских настроек? Первый код на замену бесплатный.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Навсегда на этом телефоне.</b>Новый телефон или сброс до заводских настроек? Вы получите код на замену бесплатно, а старый код перестанет работать.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Все версии на GitHub",
@@ -3707,21 +3671,17 @@ if (window.TSLang) TSLang.add({
    "t": "Что нового",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Два приложения, которые открывались в маленьком окне, теперь открываются на весь экран, а FloatAway запускается быстрее после перезагрузки телефона.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Бесплатный код на замену при каждой смене телефона или сбросе до заводских настроек.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "Smart Banka теперь всегда открывается на весь экран.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Отправьте чек на hello@tapswitch.fyi, чтобы получить его.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "Google Календарь открывается на весь экран, даже если он уже был открыт в фоне.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "После перезагрузки телефона FloatAway запускается быстрее, поэтому приложения из боковой панели раньше открываются на весь экран.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Код на старом телефоне перестанет работать, как только этот телефон обновится.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "Приложения с боковой панели, как вы и ожидали",
@@ -3887,9 +3847,9 @@ if (window.TSLang) TSLang.add({
    "t": "Когда вы добавляете папку, он сам нажимает «Edit». Он видит только, где находятся кнопки, и никогда не читает текст.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "Учётной записи нет, входить никуда не нужно.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "Та же проверка читает короткий подписанный список заменённых кодов. Она не отправляет ни код, ни Device ID. Учётной записи нет, входить никуда не нужно.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "Он не может читать ваши сообщения, файлы или любой текст на экране.",
@@ -4093,9 +4053,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>كل التحديثات القادمة مجانية.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>يبقى لك على هذا الهاتف.</b>يغطي الهاتف الذي اشتريته عليه، طالما بقيت تستخدمه. هاتف جديد أو إعادة ضبط المصنع؟ رمز الاستبدال الأول مجاني.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>يبقى لك على هذا الهاتف.</b>هاتف جديد أو إعادة ضبط المصنع؟ تحصل على رمز استبدال مجاني، ويتوقف الرمز القديم عن العمل.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "كل الإصدارات على GitHub",
@@ -4109,21 +4069,17 @@ if (window.TSLang) TSLang.add({
    "t": "ما الجديد",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "تطبيقان كانا يُفتحان في نافذة صغيرة يُفتحان الآن بملء الشاشة، ويبدأ FloatAway أسرع بعد إعادة تشغيل الهاتف.",
-   "en": "Two apps that stayed small now open full screen, and FloatAway starts sooner after a phone restart."
+  "n.free-replacement-code.moj3sd": {
+   "t": "رمز استبدال مجاني في كل مرة تنتقل فيها إلى هاتف جديد أو تعيد ضبط الهاتف.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "n.smart-banka-now-opens.notf9j": {
-   "t": "يُفتح Smart Banka الآن بملء الشاشة في كل مرة.",
-   "en": "Smart Banka now opens full screen every time."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "أرسل إيصالك بالبريد الإلكتروني إلى hello@tapswitch.fyi للحصول عليه.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "wn.li2": {
-   "t": "يُفتح تقويم Google بملء الشاشة حتى لو كان مفتوحًا بالفعل في الخلفية.",
-   "en": "Google Calendar opens full screen even when it was already open in the background."
-  },
-  "wn.li3": {
-   "t": "بعد إعادة تشغيل الهاتف، يبدأ FloatAway أسرع، فتُفتح تطبيقات الشريط الجانبي بملء الشاشة في وقت أبكر.",
-   "en": "After a phone restart, FloatAway starts sooner, so your sidebar apps open full screen earlier."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "يتوقف الرمز على هاتفك القديم عن العمل بمجرد تحديث ذلك الهاتف.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
   "n.sidebar-apps-the-way-y.jqeai4": {
    "t": "تطبيقات الشريط الجانبي، كما كنت تتوقعها",
@@ -4289,9 +4245,9 @@ if (window.TSLang) TSLang.add({
    "t": "عندما تضيف مجلدًا، يضغط Edit نيابة عنك. يرى أماكن الأزرار فقط، ولا يقرأ أي كلمات أبدًا.",
    "en": "When you add a folder, it taps Edit for you. It sees where buttons are, never any words."
   },
-  "n.there-is-no-account-to.9f0z13": {
-   "t": "لا يوجد حساب لتسجيل الدخول إليه.",
-   "en": "There is no account to sign in to."
+  "n.the-same-check-reads-a.12az86e": {
+   "t": "يقرأ الفحص نفسه قائمة قصيرة موقّعة بالرموز التي جرى استبدالها. ولا يرسل أي رمز ولا Device ID. لا يوجد حساب لتسجيل الدخول إليه.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "n.it-cannot-read-your-me.7t1drp": {
    "t": "لا يستطيع قراءة رسائلك أو ملفاتك أو أي كلمات على الشاشة.",

@@ -73,9 +73,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Semua kemas kini akan datang percuma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Kekal milik anda pada telefon itu.</b>Ia meliputi telefon tempat anda membelinya, selagi anda terus menggunakannya. Telefon baharu atau tetapan semula kilang? Kod ganti pertama anda percuma.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Kekal milik anda pada telefon itu.</b>Tukar ke telefon baharu atau buat tetapan semula kilang? Anda dapat kod ganti percuma, dan kod lama akan berhenti berfungsi.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -89,25 +89,21 @@ if (window.TSLang) TSLang.add({
    "t": "Apa yang baharu",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Tiada lagi pop-up “Tetapkan sebagai lalai” daripada aplikasi Access Card Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Kod ganti percuma setiap kali anda bertukar ke telefon baharu atau set semula telefon anda.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "Dalam Mod terbalik, buka kad akses anda dari skrin gelap dan ia terus sedia, tanpa pop-up.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "E-melkan resit anda kepada hello@tapswitch.fyi untuk mendapatkannya.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Ketik “Set it up” pada kad baharu di skrin utama, kemudian ulang langkah enam digit Penyahpepijatan wayarles sekali sahaja. Selepas itu pop-up tidak muncul lagi, walaupun semasa telefon anda sedang digunakan.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kod pada telefon lama anda berhenti berfungsi sebaik sahaja telefon itu dikemas kini.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Mod biasa berfungsi seperti dahulu.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Sudah guna? Tetapan dan kod buka kunci anda kekal. Hanya Mod terbalik pada Oppo perlukan satu langkah tambahan itu.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Sudah menggunakannya? Persediaan dan kod buka kunci anda kekal seperti biasa.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dua mod",
@@ -210,8 +206,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 daripada 65</b> pengimbas virus menandakannya",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 daripada 59</b> pengimbas virus menandakannya",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Lihat laporan penuh",
@@ -258,8 +254,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Tiada akaun untuk log masuk.",
-   "en": "There is no account to sign in to."
+   "t": "Semakan yang sama membaca senarai pendek bertandatangan bagi kod yang telah diganti. Ia tidak menghantar sebarang kod atau Device ID. Tiada akaun untuk log masuk.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Ia tidak boleh membaca nombor kad, pembayaran atau rekod pintu. Ia hanya memilih aplikasi mana yang menjawab.",
@@ -431,9 +427,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Semua update berikutnya gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Tetap milik Anda di ponsel itu.</b>Berlaku untuk ponsel tempat Anda membelinya, selama Anda masih memakainya. Ganti ponsel atau reset pabrik? Kode pengganti pertama Anda gratis.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Tetap milik Anda di ponsel itu.</b>Ganti ponsel atau reset pabrik? Anda mendapat kode pengganti gratis, dan kode lama berhenti berfungsi.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Semua versi di GitHub",
@@ -447,25 +443,21 @@ if (window.TSLang) TSLang.add({
    "t": "Yang baru",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Tidak ada lagi pop-up “Setel sebagai default” dari aplikasi Access Card Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Kode pengganti gratis setiap kali Anda pindah ke ponsel baru atau mereset ponsel.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "Di Mode terbalik, buka kartu akses dari layar yang padam dan kartunya langsung siap, tanpa pop-up.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Kirim bukti pembayaran Anda lewat email ke hello@tapswitch.fyi untuk mendapatkannya.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Ketuk “Set it up” di kartu baru pada layar utama, lalu ulangi langkah enam digit Debugging nirkabel sekali saja. Setelah itu pop-up tidak muncul lagi, juga saat ponsel sedang Anda pakai.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kode di ponsel lama Anda berhenti berfungsi begitu ponsel itu diperbarui.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Mode normal tetap berjalan seperti biasa.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Sudah memakainya? Pengaturan dan kode buka kunci Anda tetap aman. Hanya Mode terbalik di Oppo yang perlu satu langkah tambahan itu.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Sudah memakainya? Pengaturan awal dan kode buka kunci Anda tetap berlaku.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dua mode",
@@ -568,8 +560,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 dari 65</b> pemindai virus menandainya",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 dari 59</b> pemindai virus menandainya",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Lihat laporan lengkap",
@@ -616,8 +608,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Tidak ada akun yang perlu login.",
-   "en": "There is no account to sign in to."
+   "t": "Pengecekan yang sama membaca daftar singkat bertanda tangan berisi kode yang sudah diganti. Pengecekan ini tidak mengirim kode maupun Device ID. Tidak ada akun yang perlu login.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Aplikasi ini tidak bisa membaca nomor kartu, pembayaran, atau riwayat pintu. Ia hanya memilih aplikasi mana yang merespons.",
@@ -789,9 +781,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>อัปเดตครั้งต่อไปฟรีทั้งหมด</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ใช้ได้บนเครื่องที่คุณซื้อ นานเท่าที่คุณยังใช้เครื่องนั้นอยู่ เปลี่ยนเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงาน? รหัสทดแทนครั้งแรก⁠ฟรี",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>เป็นของคุณตลอด บนเครื่องที่ซื้อ</b>ย้ายไปเครื่องใหม่หรือรีเซ็ตเป็นค่าโรงงาน? คุณจะได้รหัสทดแทนฟรี และรหัสเดิมจะใช้ไม่ได้⁠อีก",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "ดูทุกเวอร์ชันบน GitHub",
@@ -805,25 +797,21 @@ if (window.TSLang) TSLang.add({
    "t": "มีอะไรใหม่",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "ไม่มีป๊อปอัป “ตั้งเป็นค่าเริ่มต้น” จากแอป Access Card ของ Oppo อีกแล้ว",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "รับรหัสทดแทนฟรีทุกครั้งที่ย้ายไปใช้เครื่องใหม่หรือรีเซ็ต⁠เครื่อง",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "ในโหมดกลับด้าน เปิดคีย์การ์ดจากหน้าจอที่ดับอยู่ การ์ดก็พร้อมใช้ทันที ไม่มีป๊อปอัป",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "ส่งใบเสร็จของคุณทางอีเมลไปที่ hello@tapswitch.fyi เพื่อรับ⁠รหัส",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "แตะ “Set it up” บนการ์ดใหม่ที่หน้าแรกของแอป แล้วทำขั้นตอนใส่ตัวเลขหกหลักของการแก้ไขข้อบกพร่องแบบไร้สายอีกครั้ง หลังจากนั้นป๊อปอัปจะไม่ขึ้นอีก แม้ตอนที่กำลังใช้โทรศัพท์อยู่",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "รหัสในเครื่องเก่าของคุณจะใช้ไม่ได้ทันทีที่เครื่องนั้น⁠อัปเดต",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "โหมดปกติใช้งานได้เหมือนเดิม",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "ใช้อยู่แล้วใช่ไหม? การตั้งค่าและรหัสปลดล็อกยังอยู่ครบ มีแค่โหมดกลับด้านบน Oppo ที่ต้องทำเพิ่มอีกหนึ่งขั้นตอน",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "ใช้งานอยู่แล้วใช่ไหม ที่ตั้งค่าไว้และรหัสปลดล็อกของคุณยังใช้ได้⁠เหมือนเดิม",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "สองโหมด",
@@ -926,8 +914,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "โปรแกรมสแกนไวรัส <b>0 จาก 65</b> ตัวที่ตรวจพบปัญหา",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "โปรแกรมสแกนไวรัส <b>0 จาก 59</b> ตัวที่ตรวจพบปัญหา",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "ดูรายงานฉบับเต็ม",
@@ -974,8 +962,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "ไม่มีบัญชีให้ต้องล็อกอิน",
-   "en": "There is no account to sign in to."
+   "t": "การเช็กครั้งเดียวกันนี้อ่านรายการรหัสที่ถูกแทนที่แล้วด้วย เป็นรายการสั้น ๆ ที่มีลายเซ็นรับรอง การเช็กนี้ไม่ส่งรหัสหรือ Device ID ไม่มีบัญชีให้ต้องล็อกอิน",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "อ่านเลขบัตร การจ่ายเงิน หรือบันทึกการเข้าออกประตูไม่ได้ แค่เลือกว่าแอปไหนจะตอบเครื่องอ่าน",
@@ -1147,9 +1135,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Cập nhật sau này đều miễn phí.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Áp dụng cho điện thoại mà bạn mua ứng dụng trên đó, bạn dùng bao lâu cũng được. Đổi điện thoại mới hoặc khôi phục cài đặt gốc? Mã thay thế đầu tiên của bạn miễn phí.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Dùng mãi trên chiếc điện thoại đó.</b>Đổi sang điện thoại mới hoặc khôi phục cài đặt gốc? Bạn nhận được mã thay thế miễn phí, còn mã cũ sẽ ngừng hoạt động.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Xem mọi phiên bản trên GitHub",
@@ -1163,25 +1151,21 @@ if (window.TSLang) TSLang.add({
    "t": "Có gì mới",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Không còn cửa sổ “Đặt làm mặc định” bật lên từ ứng dụng Access Card của Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Mã thay thế miễn phí mỗi lần bạn đổi sang điện thoại mới hoặc đặt lại máy.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "Ở Chế độ đảo ngược, mở thẻ ra vào từ màn hình đang tắt là thẻ sẵn sàng ngay, không có cửa sổ bật lên.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Gửi email kèm biên lai đến hello@tapswitch.fyi để nhận mã.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Chạm “Set it up” trên thẻ mới ở màn hình chính và làm lại bước nhập sáu chữ số của Gỡ lỗi không dây một lần. Sau đó cửa sổ bật lên không xuất hiện nữa, kể cả khi bạn đang dùng điện thoại.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Mã trên điện thoại cũ của bạn ngừng hoạt động khi điện thoại đó cập nhật.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Chế độ thường vẫn hoạt động như trước.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Bạn đã dùng rồi? Cài đặt và mã mở khóa vẫn còn nguyên. Chỉ Chế độ đảo ngược trên Oppo cần thêm một bước đó.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Bạn đang dùng rồi? Phần thiết lập và mã mở khóa của bạn vẫn giữ nguyên.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Hai chế độ",
@@ -1284,8 +1268,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 trên 65</b> trình quét virus báo có vấn đề",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 trên 59</b> trình quét virus báo có vấn đề",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Xem báo cáo đầy đủ",
@@ -1332,8 +1316,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Không có tài khoản nào phải đăng nhập.",
-   "en": "There is no account to sign in to."
+   "t": "Lần kiểm tra này cũng đọc một danh sách ngắn có chữ ký về các mã đã được thay. Nó không gửi mã hay Device ID. Không có tài khoản nào phải đăng nhập.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Nó không đọc được số thẻ, giao dịch thanh toán hay lịch sử ra vào cửa. Nó chỉ chọn ứng dụng nào sẽ trả lời.",
@@ -1505,9 +1489,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Libre ang lahat ng susunod na update.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Sakop nito ang phone na pinagbilhan mo, hangga't ginagamit mo ito. Bagong phone o factory reset? Libre ang una mong kapalit na code.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Sa iyo na habambuhay sa phone na iyon.</b>Lilipat sa bagong phone o mag-factory reset? Makakakuha ka ng libreng kapalit na code, at hihinto nang gumana ang lumang code.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Lahat ng bersyon sa GitHub",
@@ -1521,25 +1505,21 @@ if (window.TSLang) TSLang.add({
    "t": "Ano'ng bago",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Wala nang “Set as default” na pop-up mula sa Access Card app ng Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Libreng kapalit na code sa bawat paglipat sa bagong phone o pag-reset ng phone.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "Sa Reverse mode, buksan ang access card mo mula sa madilim na screen at handa na ito agad, walang pop-up.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "I-email ang resibo mo sa hello@tapswitch.fyi para makuha ito.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "I-tap ang “Set it up” sa bagong card sa home screen at ulitin nang isang beses ang hakbang sa Wireless debugging na may anim na digit. Pagkatapos nito, hindi na lalabas ang pop-up kahit gising at gamit mo ang phone.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Hihinto sa paggana ang code sa luma mong phone kapag na-update na ang phone na iyon.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Gumagana pa rin ang Normal mode gaya ng dati.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Gamit mo na ito? Mananatili ang setup at unlock code mo. Ang Reverse mode lang sa Oppo ang may isang dagdag na hakbang.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Gumagamit ka na ba nito? Mananatili ang setup at unlock code mo.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dalawang mode",
@@ -1642,8 +1622,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 sa 65</b> virus checker ang nag-flag dito",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 sa 59</b> virus checker ang nag-flag dito",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Tingnan ang buong report",
@@ -1690,8 +1670,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Walang account na kailangang i-sign in.",
-   "en": "There is no account to sign in to."
+   "t": "Binabasa rin ng parehong check ang maikling signed list ng mga napalitang code. Hindi ito nagpapadala ng code o Device ID. Walang account na kailangang i-sign in.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Hindi nito nababasa ang card number, mga bayad, o mga log ng pinto. Pinipili lang nito kung aling app ang sasagot.",
@@ -1863,9 +1843,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>以后的更新全部免费。</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>这部手机上永久有效。</b>对你购买时用的那部手机有效，只要你还在用。换新手机或恢复出厂设置？第一次补发解锁码免⁠费。",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>这部手机上永久有效。</b>换新手机或恢复出厂设置？你可以免费获得补发的解锁码，旧解锁码则会失⁠效。",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "GitHub 上的全部版本",
@@ -1879,25 +1859,21 @@ if (window.TSLang) TSLang.add({
    "t": "更新内容",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Oppo 门禁卡应用不会再弹出“设为默认”的提示了。",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "每次换新手机或恢复出厂设置，都可以免费获得补发的解⁠锁⁠码⁠。",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "在反向模式下，熄屏时打开门禁卡，卡立刻就能用，不会弹窗。",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "把收据发邮件到 hello@tapswitch.fyi，就能⁠领⁠取⁠。",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "在 TapSwitch 主页的新卡片上点“Set it up”，再做一次输入六位数字的无线调试步骤。之后即使手机亮着、正在使用，也不会再弹窗。",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "旧手机上的解⁠锁⁠码，会在那部手机更新后⁠失⁠效⁠。",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "普通模式和以前一样。",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "已经在用了？设置和解锁码都会保留。只有 Oppo 上的反向模式需要多做这一步。",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "已经在用了？之前完成的设置和解⁠锁⁠码都会⁠保⁠留⁠。",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "两种模式",
@@ -2000,8 +1976,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>65 款杀毒引擎中 0</b> 款报毒",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>59 款杀毒引擎中 0</b> 款报毒",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "查看完整报告",
@@ -2048,8 +2024,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "不需要登录任何账号。",
-   "en": "There is no account to sign in to."
+   "t": "同一次检查还会读取一份带签名的简短名单，里面是已被更换的解锁码。它不会发送解锁码，也不会发送 Device ID。不需要登录任何账号。",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "它读不到卡号、付款记录或门禁记录，只负责决定由哪个应用来回应。",
@@ -2221,9 +2197,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Todas las actualizaciones futuras son gratis.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Tuya para siempre en ese celular.</b>Cubre el celular donde la compras, mientras lo sigas usando. ¿Celular nuevo o restablecimiento de fábrica? Tu primer código de reemplazo es gratis.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Tuya para siempre en ese celular.</b>¿Celular nuevo o restablecimiento de fábrica? Recibes un código de reemplazo gratis, y el código anterior deja de funcionar.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Todas las versiones en GitHub",
@@ -2237,25 +2213,21 @@ if (window.TSLang) TSLang.add({
    "t": "Novedades",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Se acabó el aviso “Establecer como predeterminada” de la app Access Card de Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Código de reemplazo gratis cada vez que cambias de celular o lo restableces.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "En modo inverso, abre tu tarjeta de acceso con la pantalla apagada y estará lista al instante, sin aviso.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Envía tu recibo por correo a hello@tapswitch.fyi para obtenerlo.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Toca “Set it up” en la nueva tarjeta de la pantalla de inicio y vuelve a hacer una vez el paso de Depuración inalámbrica con los seis dígitos. Después, el aviso no vuelve a salir, ni siquiera con el celular en uso.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "El código de tu celular anterior deja de funcionar en cuanto ese celular se actualiza.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "El modo normal funciona como siempre.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "¿Ya la usas? Tu configuración y tu código de desbloqueo se conservan. Solo el modo inverso en Oppo pide ese paso extra.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "¿Ya lo usas? Tu configuración y tu código de desbloqueo se mantienen.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dos modos",
@@ -2358,8 +2330,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 de 65</b> antivirus lo marcan",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 de 59</b> antivirus lo marcan",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Ver el informe completo",
@@ -2406,8 +2378,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "No hay ninguna cuenta en la que iniciar sesión.",
-   "en": "There is no account to sign in to."
+   "t": "La misma revisión lee una lista corta y firmada de códigos reemplazados. No envía ni el código ni el Device ID. No hay ninguna cuenta en la que iniciar sesión.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "No puede leer números de tarjeta, pagos ni registros de acceso. Solo elige qué app responde.",
@@ -2579,9 +2551,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Wszystkie przyszłe aktualizacje za darmo.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Obejmuje telefon, na którym ją kupisz, dopóki z niego korzystasz. Nowy telefon albo reset do ustawień fabrycznych? Pierwszy kod zastępczy dostajesz za darmo.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Na zawsze Twoja na tym telefonie.</b>Nowy telefon albo reset do ustawień fabrycznych? Dostajesz bezpłatny kod zastępczy, a stary kod przestaje działać.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Wszystkie wersje na GitHubie",
@@ -2595,25 +2567,21 @@ if (window.TSLang) TSLang.add({
    "t": "Nowości",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Koniec z okienkiem “Ustaw jako domyślną” z aplikacji Access Card od Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Bezpłatny kod zastępczy przy każdej zmianie telefonu lub jego zresetowaniu.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "W trybie odwróconym otwórz kartę dostępu przy wygaszonym ekranie, a będzie od razu gotowa, bez okienka.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Wyślij potwierdzenie zakupu e-mailem na adres hello@tapswitch.fyi, aby go otrzymać.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Stuknij „Set it up” na nowej karcie na ekranie głównym i jeszcze raz przejdź krok Debugowania bezprzewodowego z sześcioma cyframi. Potem okienko nie pojawia się także wtedy, gdy korzystasz z telefonu.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kod na starym telefonie przestaje działać, gdy ten telefon się zaktualizuje.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Tryb normalny działa jak dotąd.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Korzystasz już z aplikacji? Konfiguracja i kod odblokowujący zostają. Tylko tryb odwrócony na Oppo wymaga tego jednego dodatkowego kroku.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Już korzystasz? Twoja konfiguracja i kod odblokowujący zostają bez zmian.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dwa tryby",
@@ -2716,8 +2684,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 z 65</b> antywirusów zgłasza zagrożenie",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 z 59</b> antywirusów zgłasza zagrożenie",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Zobacz pełny raport",
@@ -2764,8 +2732,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Nie ma żadnego konta, do którego trzeba się logować.",
-   "en": "There is no account to sign in to."
+   "t": "Ta sama kontrola odczytuje krótką, podpisaną listę wymienionych kodów. Nie wysyła żadnego kodu ani Device ID. Nie ma żadnego konta, do którego trzeba się logować.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Nie może odczytać numerów kart, płatności ani historii wejść. Wybiera tylko, która aplikacja odpowiada.",
@@ -2937,9 +2905,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Každá další aktualizace zdarma.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Ve vašem telefonu navždy.</b>Platí pro telefon, na kterém aplikaci koupíte, dokud ho používáte. Nový telefon nebo obnovení továrního nastavení? První náhradní kód máte zdarma.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Ve vašem telefonu navždy.</b>Nový telefon nebo obnovení továrního nastavení? Náhradní kód dostanete zdarma a starý kód přestane fungovat.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Všechny verze na GitHubu",
@@ -2953,25 +2921,21 @@ if (window.TSLang) TSLang.add({
    "t": "Novinky",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Žádné další okno “Nastavit jako výchozí” z aplikace Access Card od Oppa.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Náhradní kód zdarma při každé výměně telefonu nebo jeho resetu.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "V obráceném režimu otevřete přístupovou kartu ze zhasnutého displeje a je hned připravená, bez okna.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Pošlete e-mailem doklad o koupi na hello@tapswitch.fyi, abyste ho získali.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Klepněte na „Set it up“ na nové kartě na domovské obrazovce a jednou zopakujte krok Bezdrátového ladění se šesti číslicemi. Pak se okno už neobjeví, ani když telefon právě používáte.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Kód ve starém telefonu přestane fungovat, jakmile se tento telefon aktualizuje.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Normální režim funguje jako dřív.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Už aplikaci používáte? Nastavení i odemykací kód se zachovají. Jen obrácený režim na Oppu chce ten jeden krok navíc.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Už ho používáte? Vaše nastavení a odemykací kód zůstávají beze změny.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Dva režimy",
@@ -3074,8 +3038,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 z 65</b> antivirů hlásí hrozbu",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 z 59</b> antivirů hlásí hrozbu",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Zobrazit celou zprávu",
@@ -3122,8 +3086,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Nemá žádný účet, do kterého byste se přihlašovali.",
-   "en": "There is no account to sign in to."
+   "t": "Stejná kontrola čte krátký podepsaný seznam nahrazených kódů. Neodesílá žádný kód ani Device ID. Nemá žádný účet, do kterého byste se přihlašovali.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Nemůže číst čísla karet, platby ani záznamy o vstupech. Jen vybírá, která aplikace odpoví.",
@@ -3295,9 +3259,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>Все обновления бесплатны.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>Навсегда на этом телефоне.</b>Покупка действует на телефоне, на котором вы её сделали, пока вы им пользуетесь. Новый телефон или сброс до заводских настроек? Первый код на замену бесплатный.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>Навсегда на этом телефоне.</b>Новый телефон или сброс до заводских настроек? Вы получите код на замену бесплатно, а старый код перестанет работать.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "Все версии на GitHub",
@@ -3311,25 +3275,21 @@ if (window.TSLang) TSLang.add({
    "t": "Что нового",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "Больше никаких окон «Сделать картой по умолчанию» от приложения Access Card на Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "Бесплатный код на замену при каждой смене телефона или сбросе до заводских настроек.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "В обратном режиме откройте пропуск при погасшем экране, и он сразу готов, без всплывающего окна.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "Отправьте чек на hello@tapswitch.fyi, чтобы получить его.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "Нажмите «Set it up» на новой карточке на главном экране приложения и ещё раз пройдите шаг с отладкой по Wi-Fi и шестью цифрами. После этого всплывающее окно не появляется, даже когда вы пользуетесь телефоном.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "Код на старом телефоне перестанет работать, как только этот телефон обновится.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "Обычный режим работает как раньше.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "Уже пользуетесь? Настройки и код разблокировки сохранятся. Лишний шаг нужен только в обратном режиме на Oppo.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "Уже пользуетесь? Ваша настройка и код разблокировки сохранятся.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "Два режима",
@@ -3432,8 +3392,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 из 65</b> антивирусов нашли угрозу",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 из 59</b> антивирусов нашли угрозу",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "Открыть полный отчёт",
@@ -3480,8 +3440,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "Учётной записи нет, входить никуда не нужно.",
-   "en": "There is no account to sign in to."
+   "t": "Та же проверка читает короткий подписанный список заменённых кодов. Она не отправляет ни код, ни Device ID. Учётной записи нет, входить никуда не нужно.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "Он не может читать номера карт, платежи или историю открытия дверей. Он только выбирает, какое приложение ответит.",
@@ -3653,9 +3613,9 @@ if (window.TSLang) TSLang.add({
    "t": "<b>كل التحديثات القادمة مجانية.</b>",
    "en": "<b>Every future update is free.</b>"
   },
-  "n.yours-for-good-on-that.ax8g7y": {
-   "t": "<b>يبقى لك على هذا الهاتف.</b>يغطي الهاتف الذي اشتريته عليه، طالما بقيت تستخدمه. هاتف جديد أو إعادة ضبط المصنع؟ رمز الاستبدال الأول مجاني.",
-   "en": "<b>Yours for good on that phone.</b>It covers the phone you buy it on, for as long as you use it. New phone or factory reset? Your first replacement code is&nbsp;free."
+  "n.yours-for-good-on-that.197d1ll": {
+   "t": "<b>يبقى لك على هذا الهاتف.</b>هاتف جديد أو إعادة ضبط المصنع؟ تحصل على رمز استبدال مجاني، ويتوقف الرمز القديم عن العمل.",
+   "en": "<b>Yours for good on that phone.</b>Moving to a new phone or doing a factory reset? You get a free replacement code, and the old one stops&nbsp;working."
   },
   "cta.all": {
    "t": "كل الإصدارات على GitHub",
@@ -3669,25 +3629,21 @@ if (window.TSLang) TSLang.add({
    "t": "ما الجديد",
    "en": "What’s new"
   },
-  "wn.lead": {
-   "t": "لا مزيد من نافذة “تعيين كافتراضي” من تطبيق Access Card في Oppo.",
-   "en": "No more “Set as default” pop-up from Oppo’s Access Card app."
+  "n.free-replacement-code.moj3sd": {
+   "t": "رمز استبدال مجاني في كل مرة تنتقل فيها إلى هاتف جديد أو تعيد ضبط الهاتف.",
+   "en": "Free replacement code each time you move to a new phone or reset it."
   },
-  "wn.li1": {
-   "t": "في الوضع العكسي، افتح بطاقة الدخول والشاشة مطفأة وستكون جاهزة فورًا، بلا نافذة منبثقة.",
-   "en": "In Reverse mode, open your access card from a dark screen and it is ready, with no pop-up."
+  "n.email-your-receipt-to.3z8l50": {
+   "t": "أرسل إيصالك بالبريد الإلكتروني إلى hello@tapswitch.fyi للحصول عليه.",
+   "en": "Email your receipt to hello@tapswitch.fyi to get it."
   },
-  "n.tap-set-it-up-on-the-n.150hugd": {
-   "t": "اضغط «Set it up» على البطاقة الجديدة في الشاشة الرئيسية للتطبيق، وأعد خطوة تصحيح الأخطاء اللاسلكي ذات الأرقام الستة مرة واحدة. بعدها لن تظهر النافذة المنبثقة، حتى وأنت تستخدم الهاتف.",
-   "en": "Tap “Set it up” on the new home screen card and redo the six-digit Wireless debugging step once. The pop-up then stays away when your phone is awake too."
+  "n.the-code-on-your-old-p.uvcuvk": {
+   "t": "يتوقف الرمز على هاتفك القديم عن العمل بمجرد تحديث ذلك الهاتف.",
+   "en": "The code on your old phone stops working once that phone updates."
   },
-  "wn.li3": {
-   "t": "الوضع العادي يعمل كما كان.",
-   "en": "Normal mode works as before."
-  },
-  "wn.carry": {
-   "t": "هل تستخدمه بالفعل؟ إعداداتك ورمز التفعيل يبقيان كما هما. الوضع العكسي على Oppo وحده يحتاج هذه الخطوة الإضافية.",
-   "en": "Already using it? Your setup and unlock code carry over. Only Reverse mode on Oppo asks for the one extra step."
+  "n.already-using-it-your.7re2ie": {
+   "t": "هل تستخدمه بالفعل؟ يبقى إعدادك ورمز فتح القفل كما هما.",
+   "en": "Already using it? Your setup and unlock code carry over."
   },
   "n.two-modes.1kor0cl": {
    "t": "وضعان",
@@ -3790,8 +3746,8 @@ if (window.TSLang) TSLang.add({
    "en": "TapSwitch is not on the Play Store, so you can check it yourself with a free virus scan."
   },
   "facts.scanResult": {
-   "t": "<b>0 من 65</b> برنامج مكافحة فيروسات يعتبره خطرًا",
-   "en": "<b>0 of 65</b> virus checkers flag it"
+   "t": "<b>0 من 59</b> برنامج مكافحة فيروسات يعتبره خطرًا",
+   "en": "<b>0 of 59</b> virus checkers flag it"
   },
   "facts.report": {
    "t": "اطّلع على التقرير الكامل",
@@ -3838,8 +3794,8 @@ if (window.TSLang) TSLang.add({
    "en": "A tiny invisible window, so your phone does not pause TapSwitch while your door app opens. The same window tells TapSwitch when a finger touches the screen, never where. That lets it switch to your door card a moment before your door app opens from Recent Apps. On Oppo, setup may switch it on. TapSwitch uses it only in Reverse mode."
   },
   "perms.3.d": {
-   "t": "لا يوجد حساب لتسجيل الدخول إليه.",
-   "en": "There is no account to sign in to."
+   "t": "يقرأ الفحص نفسه قائمة قصيرة موقّعة بالرموز التي جرى استبدالها. ولا يرسل أي رمز ولا Device ID. لا يوجد حساب لتسجيل الدخول إليه.",
+   "en": "The same check reads a short signed list of replaced codes. It sends no code and no Device ID. There is no account to sign in to."
   },
   "perms.4.d": {
    "t": "لا يستطيع قراءة أرقام البطاقات أو المدفوعات أو سجلات فتح الأبواب. كل ما يفعله هو اختيار التطبيق الذي يستجيب.",

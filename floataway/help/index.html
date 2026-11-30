@@ -61,7 +61,7 @@
       "name": "What if I get a new phone or reset mine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to hello@tapswitch.fyi. After that, a new phone or another factory reset needs a new purchase. Keep your unlock email. Your code is also under Settings in the app."
+        "text": "Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to hello@tapswitch.fyi. The old code stops working once that phone goes online with the latest FloatAway. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected. Keep your unlock email. Your code is also under Settings in the app."
       }
     },
     {
@@ -223,7 +223,9 @@ html { scroll-padding-top: calc(64px + var(--strip-h, 0px)); }
 :root { --blue-text: #2160CB; } /* the darker blue for text on the pale strip (4.5 to 1 and up) */
 :root[data-theme="dark"] { --blue-text: #6FA8FF; }
 /* 44 px tap areas that look the same: padding that the matching negative margin takes back */
-td > a:only-child, main p > a[href="/#careful"] { display: inline-block; padding-block: 14px; margin-block: -14px; }
+td > a:only-child, main p > a[href="/#careful"], main p > a[href^="mailto:"] { display: inline-block; padding-block: 14px; margin-block: -14px; }
+/* the line below a mailto link paints over its lower padding (only 40 px took a tap); position:relative lifts the link above it. The other two links already measure 50+ px, so they stay as they are */
+main p > a[href^="mailto:"] { position: relative; }
 footer p:has(> a) { display: flex; flex-wrap: wrap; align-items: center; column-gap: .3em; margin: 0; } footer p > a { display: inline-block; padding-block: 14px; } /* gv8 */
 .toc { margin-top: 20px; padding-block: 4px; } html.langwait main, html.langwait .bar .qlink { visibility: hidden; }
 .toc li { margin: 0; } .toc a { display: block; box-sizing: border-box; min-height: 44px; padding-block: 10px; } /* hv2: each question is one 44 px band, no overlap with its neighbours, the number beside the first line */
@@ -281,7 +283,7 @@ html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
     <p data-i18n="n.floataway-stops-floata.zhr6db">FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing.</p>
 
     <h2 id="new-phone" data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2">What if I get a new phone or reset mine?</h2>
-    <p data-i18n="n.your-code-is-tied-to-o.6edsa4">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. Your first replacement is free: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. After that, a new phone or another factory reset needs a new purchase.</p>
+    <p data-i18n="n.your-code-is-tied-to-o.1l39utp">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest FloatAway. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
     <p data-i18n="n.keep-your-unlock-email.3mwa1i">Keep your unlock email. Your code is also under Settings in the app.</p>
 
     <h2 id="uninstall" data-i18n="q4">I uninstalled FloatAway and shared files still open full screen. How do I undo it?</h2>
