@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "issued": 1796022490,
+  "issued": 1796024344,
   "revoked": [
-    "fe0868f2ffcc44e819cb621e723ec0d1cc920065ff1435cb39a38221085deba3"
+    "ef1e6a51bce5c7cca1a3343abb01ea116dfb5a491671e50eb4b8835797ff520a"
   ],
   "revoked_phones": [],
-  "sig": "MEUCIDkibWgeAyT2WwdthmZo5eM0IdF3dLDflY9Xc14WM9vtAiEAggdU8bcxECVWSbPCm4NXXxsuI9SKF894oBdaA4ceioo="
+  "sig": "MEYCIQC9KXTxWQIYEita/vhGf9ada8cml522HpPJ4/jqa1ZUTgIhAO96zTMclK8fI0QL7b0WxQJ6Xsa2jtz9SdfDBdeqPBLs"
 }
