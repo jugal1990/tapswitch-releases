@@ -9,13 +9,8 @@
   var h = new Date().getHours(), t = h >= 7 && h < 19 ? "light" : "dark";
   var q = location.search.match(/[?&]theme=(light|dark)\b/); if (q) t = q[1];
   document.documentElement.setAttribute("data-theme", t);
-  // gv5: a visitor who closed the Also from us strip before never sees it; gv6: Arabic (saved, a #ar address or the phone language) is right to left before anything draws
+  // gv5: a visitor who closed the Also from us strip before never sees it
   try { if (localStorage.getItem("xstrip-closed") === "1") document.documentElement.classList.add("xclosed"); } catch (e) {}
-  var L = ["en", "ms", "id", "th", "vi", "fil", "zh", "es", "pl", "cs", "ru", "ar"], g = location.hash.slice(1), s = null, a = { tl: "fil", "in": "id" };
-  try { s = localStorage.getItem("site-lang"); } catch (e) {}
-  if (L.indexOf(g) < 0) g = L.indexOf(s) >= 0 ? s : (function () { for (var i = 0, l = navigator.languages || [navigator.language || "en"]; i < l.length; i++) { var b = String(l[i]).toLowerCase().split("-")[0]; b = a[b] || b; if (L.indexOf(b) >= 0) return b; } return "en"; })();
-  if (g === "ar") document.documentElement.dir = "rtl";
-  if (g !== "en") { document.documentElement.classList.add("langwait"); setTimeout(function () { document.documentElement.classList.remove("langwait"); }, 1000); }   // kv1: no English first frame, then a jump; 1 s limit
 })();
 </script>
 <title>Oppo Sidebar apps full screen: questions</title>
@@ -173,7 +168,6 @@ h1, h2 { text-wrap: balance; font-family: var(--display); letter-spacing: -.025e
 .bar .wrap { display: flex; align-items: center; height: 52px; max-width: 1120px; }
 .brand { color: inherit; text-decoration: none !important; display: flex; align-items: center; gap: 9px; font: 600 17px/1 var(--display); letter-spacing: -.02em; }
 .brand svg { width: 26px; height: 26px; }
-.bar .langwrap { margin-inline-start: auto; }
 
 main { padding-block: 40px 56px; }
 h1 { font-size: clamp(1.9rem, 4.4vw, 2.6rem); line-height: 1.12; font-weight: 700; margin: 0 0 14px; }
@@ -200,16 +194,13 @@ footer { padding-block: 16px 32px; color: var(--muted); font-size: .8rem; line-h
 footer .wrap::before { content: ""; display: block; border-top: 1px solid var(--line); margin-bottom: 22px; }
 footer p { margin: 0 0 8px; }
 
-/* ---- the new look on this page: the home page's top strip and bar (Questions link, language button), tap sizes, tighter spacing ---- */
+/* ---- the new look on this page: the home page's top strip and bar (Questions link), tap sizes, tighter spacing ---- */
 html { scroll-padding-top: calc(64px + var(--strip-h, 0px)); }
 .bar .wrap { gap: 10px; }
 .bar .brand { flex-shrink: 0; min-height: 44px; }
 .spacer { flex: 1; }
 .qlink { flex-shrink: 0; display: inline-flex; align-items: center; height: 44px; padding: 0 10px; border-radius: 999px; color: var(--ink); font: 500 .88rem var(--body); text-decoration: none !important; white-space: nowrap; }
 .qlink:hover { background: var(--quiet); }
-.bar .langwrap { margin-inline-start: 0; }
-.bar #langBtn { height: 44px; }
-@media (max-width: 520px) { .bar #langBtn .now { display: none; } }
 :root { --fill: #E8E8ED; --seg-on: #FFFFFF; }
 :root[data-theme="dark"] { --fill: #1D1D1F; --seg-on: #3A3A3C; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fill: #1D1D1F; --seg-on: #3A3A3C; } }
@@ -227,14 +218,10 @@ td > a:only-child, main p > a[href="/#careful"], main p > a[href^="mailto:"] { d
 /* the line below a mailto link paints over its lower padding (only 40 px took a tap); position:relative lifts the link above it. The other two links already measure 50+ px, so they stay as they are */
 main p > a[href^="mailto:"] { position: relative; }
 footer p:has(> a) { display: flex; flex-wrap: wrap; align-items: center; column-gap: .3em; margin: 0; } footer p > a { display: inline-block; padding-block: 14px; } /* gv8 */
-.toc { margin-top: 20px; padding-block: 4px; } html.langwait main, html.langwait .bar .qlink { visibility: hidden; }
+.toc { margin-top: 20px; padding-block: 4px; }
 .toc li { margin: 0; } .toc a { display: block; box-sizing: border-box; min-height: 44px; padding-block: 10px; } /* hv2: each question is one 44 px band, no overlap with its neighbours, the number beside the first line */
-@media (max-width: 380px) { .bar .wrap { gap: 6px; } .qlink { padding: 0 6px; } .bar #langBtn > svg { display: none; } } /* kv2: the bar fits a 320 px phone in every language (the flag stays) */
-#langMenu button { min-height: 44px; }
-#langMenu { max-height: calc(100vh - 120px); } /* gv1: all 12 rows of 44 px show on a laptop and a normal phone; a very short screen scrolls */
+@media (max-width: 380px) { .bar .wrap { gap: 6px; } .qlink { padding: 0 6px; } } /* kv2: the bar fits a 320 px phone */
 .xclosed .xstrip { display: none; } /* gv5 */
-/* Arabic page: a line that stays English among Arabic ones keeps its place at the right and its words run left to right */
-[data-ltr="w"] { unicode-bidi: plaintext; text-align: right; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --blue-text: #6FA8FF; } }
 .xstrip a:hover .go { text-decoration: underline; text-underline-offset: 3px; }
 .xstrip .x { flex: none; width: 44px; align-self: stretch; border: 0; background: none; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }
@@ -242,112 +229,99 @@ main { padding-block: 24px 40px; }
 h2 { margin: 36px 0 8px; }
 .cta { margin: 40px 0 0; }
 .cta a.btn { min-height: 44px; display: inline-flex; align-items: center; }
-html[dir="rtl"] .toc ol, html[dir="rtl"] ol.steps { padding-left: 0; padding-right: 1.3em; }
-html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
 </style>
 </head>
 <body id="top">
-<header class="bar" id="bar"><div class="xstrip" id="xstrip"><a href="/"><img src="../../assets/logo.svg" alt=""><span data-i18n="strip.text">Also from us: <b>TapSwitch</b>, your access card and Google Wallet on one phone.</span><span class="go" data-i18n="strip.go">See TapSwitch ›</span><span class="sh" data-i18n="n.also-from-us-tapswitch.piefq6">Also from us: <b>TapSwitch</b> ›</span></a><button class="x" type="button" aria-label="Close" data-i18n-attr="aria-label:strip.close">×</button></div><div class="wrap" id="barIn"><a class="brand" href="/floataway/" aria-label="FloatAway home page" data-i18n-attr="aria-label:bar.brand">
+<header class="bar" id="bar"><div class="xstrip" id="xstrip"><a href="/"><img src="../../assets/logo.svg" alt=""><span>Also from us: <b>TapSwitch</b>, your access card and Google Wallet on one phone.</span><span class="go">See TapSwitch ›</span><span class="sh">Also from us: <b>TapSwitch</b> ›</span></a><button class="x" type="button" aria-label="Close">×</button></div><div class="wrap" id="barIn"><a class="brand" href="/floataway/" aria-label="FloatAway home page">
       <svg viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="faBg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6FB0FF"/><stop offset=".5" stop-color="#4C86EC"/><stop offset="1" stop-color="#2E5DC0"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#faBg)"/><g fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path d="M41,31 H67 A10,10 0 0 1 77,41 V67 A10,10 0 0 1 67,77 H41 A10,10 0 0 1 31,67 V41 A10,10 0 0 1 41,31 Z" opacity=".55"/><path d="M58,50 L66,42 M58,42 L66,42 L66,50"/><path d="M50,58 L42,66 M50,66 L42,66 L42,58"/></g></svg>
       FloatAway
-    </a><span class="spacer"></span><a class="qlink" href="/floataway/help/" aria-current="page" data-i18n="bar.help">Questions</a></div></header>
+    </a><span class="spacer"></span><a class="qlink" href="/floataway/help/" aria-current="page">Questions</a></div></header>
 <main>
   <div class="wrap">
-    <h1 data-i18n="h1">FloatAway common questions</h1>
-    <p class="lede" data-i18n="lede">FloatAway opens apps from Oppo’s Smart Sidebar full screen, in one tap. Here are the questions people ask most.</p>
+    <h1>FloatAway common questions</h1>
+    <p class="lede">FloatAway opens apps from Oppo’s Smart Sidebar full screen, in one tap. Here are the questions people ask most.</p>
 
-    <nav class="toc" aria-label="Questions on this page" data-i18n-attr="aria-label:toc.aria">
+    <nav class="toc" aria-label="Questions on this page">
       <ol>
-        <li><a data-i18n="q1" href="#shared">What about files I share from one app to another?</a></li>
-        <li><a data-i18n="q2" href="#open-apps">What happens to apps I already have open?</a></li>
-        <li><a data-i18n="q3" href="#trial">What happens when the 14 days end?</a></li>
-        <li><a data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2" href="#new-phone">What if I get a new phone or reset mine?</a></li>
-        <li><a data-i18n="q4" href="#uninstall">I uninstalled FloatAway and shared files still open full screen. How do I undo it?</a></li>
-        <li><a data-i18n="q5" href="#folders">What are Sidebar folders?</a></li>
-        <li><a data-i18n="q6" href="#blocked">Why does it say “Can’t use this folder”?</a></li>
-        <li><a data-i18n="q7" href="#wifi">Why does it say “Connect to Wi-Fi first”?</a></li>
-        <li><a data-i18n="q8" href="#add-yourself">Why does FloatAway ask me to add a folder myself?</a></li>
-        <li><a data-i18n="q9" href="#remove-folder">How do I remove a folder?</a></li>
-        <li><a data-i18n="q10" href="#gone">What if I delete or rename a folder?</a></li>
-        <li><a data-i18n="q11" href="#every-way">What are all the ways to open Smart Sidebar apps full screen?</a></li>
+        <li><a href="#shared">What about files I share from one app to another?</a></li>
+        <li><a href="#open-apps">What happens to apps I already have open?</a></li>
+        <li><a href="#trial">What happens when the 14 days end?</a></li>
+        <li><a href="#new-phone">What if I get a new phone or reset mine?</a></li>
+        <li><a href="#uninstall">I uninstalled FloatAway and shared files still open full screen. How do I undo it?</a></li>
+        <li><a href="#folders">What are Sidebar folders?</a></li>
+        <li><a href="#blocked">Why does it say “Can’t use this folder”?</a></li>
+        <li><a href="#wifi">Why does it say “Connect to Wi-Fi first”?</a></li>
+        <li><a href="#add-yourself">Why does FloatAway ask me to add a folder myself?</a></li>
+        <li><a href="#remove-folder">How do I remove a folder?</a></li>
+        <li><a href="#gone">What if I delete or rename a folder?</a></li>
+        <li><a href="#every-way">What are all the ways to open Smart Sidebar apps full screen?</a></li>
       </ol>
     </nav>
 
-    <h2 id="shared" data-i18n="q1">What about files I share from one app to another?</h2>
-    <p data-i18n="n.they-open-full-screen.z70kf3">They open full screen too. If you do not want that, turn it off with the switch on FloatAway’s home screen.</p>
+    <h2 id="shared">What about files I share from one app to another?</h2>
+    <p>They open full screen too. If you do not want that, turn it off with the switch on FloatAway’s home screen.</p>
 
-    <h2 id="open-apps" data-i18n="q2">What happens to apps I already have open?</h2>
-    <p data-i18n="a2.1">They stay where they are. FloatAway only changes how an app opens.</p>
+    <h2 id="open-apps">What happens to apps I already have open?</h2>
+    <p>They stay where they are. FloatAway only changes how an app opens.</p>
 
-    <h2 id="trial" data-i18n="q3">What happens when the 14 days end?</h2>
-    <p data-i18n="n.floataway-stops-floata.zhr6db">FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing.</p>
+    <h2 id="trial">What happens when the 14 days end?</h2>
+    <p>FloatAway stops. FloatAway asks you to buy it. Sidebar apps open in the small window again, as before. Shared files go back too. Your sidebar folders are removed. If you buy, you set your folders up again. If you do not, you owe nothing.</p>
 
-    <h2 id="new-phone" data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2">What if I get a new phone or reset mine?</h2>
-    <p data-i18n="n.your-code-is-tied-to-o.1l39utp">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest FloatAway. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
-    <p data-i18n="n.keep-your-unlock-email.3mwa1i">Keep your unlock email. Your code is also under Settings in the app.</p>
+    <h2 id="new-phone">What if I get a new phone or reset mine?</h2>
+    <p>Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall FloatAway. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest FloatAway. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
+    <p>Keep your unlock email. Your code is also under Settings in the app.</p>
 
-    <h2 id="uninstall" data-i18n="q4">I uninstalled FloatAway and shared files still open full screen. How do I undo it?</h2>
-    <p data-i18n="a4.1">The sharing switch is a phone setting, so it stays after FloatAway is gone. Reinstall FloatAway, run the setup again, and switch it off on FloatAway’s home screen. Then you can uninstall it.</p>
+    <h2 id="uninstall">I uninstalled FloatAway and shared files still open full screen. How do I undo it?</h2>
+    <p>The sharing switch is a phone setting, so it stays after FloatAway is gone. Reinstall FloatAway, run the setup again, and switch it off on FloatAway’s home screen. Then you can uninstall it.</p>
 
-    <h2 id="folders" data-i18n="q5">What are Sidebar folders?</h2>
-    <p data-i18n="a5.1">They put up to three folders from your phone on the Smart Sidebar as buttons. Tap a button and the folder opens full screen. The feature has a BETA tag because it is new and still being polished.</p>
+    <h2 id="folders">What are Sidebar folders?</h2>
+    <p>They put up to three folders from your phone on the Smart Sidebar as buttons. Tap a button and the folder opens full screen. The feature has a BETA tag because it is new and still being polished.</p>
 
-    <h2 id="blocked" data-i18n="q6">Why does it say “Can’t use this folder”?</h2>
-    <p data-i18n="n.android-blocks-some-fo.fv7qnp">Android blocks some folders, like Download and your phone’s main storage. Pick a folder inside one of them instead.</p>
+    <h2 id="blocked">Why does it say “Can’t use this folder”?</h2>
+    <p>Android blocks some folders, like Download and your phone’s main storage. Pick a folder inside one of them instead.</p>
 
-    <h2 id="wifi" data-i18n="q7">Why does it say “Connect to Wi-Fi first”?</h2>
-    <p data-i18n="a7.1">Adding or clearing a folder needs Wi-Fi. Connect, then try again.</p>
+    <h2 id="wifi">Why does it say “Connect to Wi-Fi first”?</h2>
+    <p>Adding or clearing a folder needs Wi-Fi. Connect, then try again.</p>
 
-    <h2 id="add-yourself" data-i18n="q8">Why does FloatAway ask me to add a folder myself?</h2>
-    <p data-i18n="n.sometimes-adding-a-fol.b7664i">Sometimes adding a folder does not finish. FloatAway then shows the steps. Open the sidebar, tap Edit, find the folder, tap its plus sign, then tap Done. It also sends me a short report, without the folder’s name, so I can fix it.</p>
+    <h2 id="add-yourself">Why does FloatAway ask me to add a folder myself?</h2>
+    <p>Sometimes adding a folder does not finish. FloatAway then shows the steps. Open the sidebar, tap Edit, find the folder, tap its plus sign, then tap Done. It also sends me a short report, without the folder’s name, so I can fix it.</p>
 
-    <h2 id="remove-folder" data-i18n="q9">How do I remove a folder?</h2>
-    <p data-i18n="a9.1">On FloatAway’s home screen, tap its slot, then tap Clear this slot. Its button leaves the sidebar.</p>
+    <h2 id="remove-folder">How do I remove a folder?</h2>
+    <p>On FloatAway’s home screen, tap its slot, then tap Clear this slot. Its button leaves the sidebar.</p>
 
-    <h2 id="gone" data-i18n="q10">What if I delete or rename a folder?</h2>
-    <p data-i18n="a10.1">Its button tells you the folder is gone and opens Sidebar folders, so you can pick a new one.</p>
+    <h2 id="gone">What if I delete or rename a folder?</h2>
+    <p>Its button tells you the folder is gone and opens Sidebar folders, so you can pick a new one.</p>
 
-    <h2 id="every-way" data-i18n="q11">What are all the ways to open Smart Sidebar apps full screen?</h2>
-    <p data-i18n="a11.1">There are three. Pick the one that fits your day.</p>
+    <h2 id="every-way">What are all the ways to open Smart Sidebar apps full screen?</h2>
+    <p>There are three. Pick the one that fits your day.</p>
     <div class="ways"><table>
-      <tr><th data-i18n="ways.r0.c1">Way</th><th data-i18n="ways.r0.c2">Cost</th><th data-i18n="ways.r0.c3">What you do every day</th></tr>
-      <tr><td data-i18n="ways.r1.c1">Expand the floating window by hand</td><td data-i18n="ways.r1.c2">Free</td><td data-i18n="ways.r1.c3">Expand it every time you open an app from the sidebar</td></tr>
-      <tr><td data-i18n="ways.r2.c1">Open the app from your home screen instead</td><td data-i18n="ways.r2.c2">Free</td><td data-i18n="ways.r2.c3">Leave the sidebar and find the app on your home screen</td></tr>
-      <tr><td data-i18n="ways.r3.c1"><a href="/floataway/">FloatAway</a></td><td data-i18n="ways.r3.c2"><span style="white-space: nowrap">US$7.35</span> once, after 14 days free</td><td data-i18n="n.nothing-tap-it-in-the.1846uvx"><b>Nothing.</b> Tap it in the sidebar and it opens full screen, so you never expand a window.</td></tr>
+      <tr><th>Way</th><th>Cost</th><th>What you do every day</th></tr>
+      <tr><td>Expand the floating window by hand</td><td>Free</td><td>Expand it every time you open an app from the sidebar</td></tr>
+      <tr><td>Open the app from your home screen instead</td><td>Free</td><td>Leave the sidebar and find the app on your home screen</td></tr>
+      <tr><td><a href="/floataway/">FloatAway</a></td><td><span style="white-space: nowrap">US$7.35</span> once, after 14 days free</td><td><b>Nothing.</b> Tap it in the sidebar and it opens full screen, so you never expand a window.</td></tr>
     </table></div>
 
     <div class="cta">
-      <p data-i18n="n.try-it-free-on-your-ow.13aj9oz">Try it free on your own phone for 14 days. Setup takes about five minutes.</p>
-      <a class="btn" data-i18n="cta.btn" href="/floataway/#price">Get FloatAway</a>
+      <p>Try it free on your own phone for 14 days. Setup takes about five minutes.</p>
+      <a class="btn" href="/floataway/#price">Get FloatAway</a>
     </div>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <p data-i18n="foot.1">Made by one person. Contact me: <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a></p>
-    <p data-i18n="foot.2">FloatAway is not affiliated with Oppo.</p>
+    <p>Made by one person. Contact me: <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a></p>
+    <p>FloatAway is not affiliated with Oppo.</p>
   </div>
 </footer>
-<script src="../../assets/lang/lang.js"></script>
-<script src="../../assets/lang/floataway-help.js"></script>
 <script>
-/* The top strip closes for good on this browser (live behaviour). No language counter in the drafts. */
+/* The top strip closes for good on this browser (live behaviour). */
 (function () {
-  document.documentElement.classList.remove("langwait");   // the language words are in
-  if (window.TSLang) {
-    var dirs = function (lang) {
-      [].slice.call(document.querySelectorAll("[data-ltr]")).forEach(function (el) { el.removeAttribute("data-ltr"); });
-      if (lang === "ar") [].slice.call(document.querySelectorAll("[data-i18n]")).forEach(function (el) { var t = el.textContent; if (/[A-Za-z]{3}/.test(t) && !/[\u0600-\u06FF]/.test(t)) el.setAttribute("data-ltr", "w"); });
-    };
-    TSLang.onChange(dirs); dirs(TSLang.lang);
-  }
   var xs = document.getElementById("xstrip");
   var fit = function () { document.documentElement.style.setProperty("--strip-h", (xs.isConnected ? xs.offsetHeight : 0) + "px"); };
   var closed = false; try { closed = localStorage.getItem("xstrip-closed") === "1"; } catch (e) {}
   if (closed) xs.remove();
   else xs.querySelector(".x").onclick = function () { xs.remove(); fit(); try { localStorage.setItem("xstrip-closed", "1"); } catch (e) {} };
   fit(); addEventListener("resize", fit);
-  if (window.TSLang) TSLang.onChange(fit);   // jv1: a new language can change the strip height
 })();
 </script>
 <script>
@@ -366,26 +340,6 @@ html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
   function send(stage) { try { navigator.sendBeacon(url, JSON.stringify({ stage: stage })); } catch (e) {} }
   var day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   try { if (localStorage.getItem('fa-day') !== day) { localStorage.setItem('fa-day', day); send('visit'); } } catch (e) { /* storage blocked: send nothing rather than a visit on every page load */ }
-  // lang-view-start
-  // One language view per browser per day per language; no storage means once per page load.
-  function langView(code, day, store, send, seen, prefix) {
-    try {
-      if (store.getItem('ts-owner')) return;
-      if (store.getItem(prefix + code) === day) return;
-      store.setItem(prefix + code, day);
-    } catch (e) {
-      if (seen[code]) return;
-      seen[code] = 1;
-    }
-    send(code);
-  }
-  // lang-view-end
-  var langSeen = {}, langStore = null;
-  try { langStore = localStorage; } catch (e) {}
-  function sendLang(code) { try { navigator.sendBeacon(url, JSON.stringify({ stage: 'lang', lang: code })); } catch (e) {} }
-  function langViewed(code) { langView(code, day, langStore, sendLang, langSeen, 'fa-lang-'); }
-  langViewed((window.TSLang && window.TSLang.lang) || 'en');
-  if (window.TSLang && window.TSLang.onChange) window.TSLang.onChange(langViewed);
   // only a real link counts: the Download link to the FloatAway.apk file (the new buttons carry no data-download mark)
   document.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('a[href$="/FloatAway.apk"]')) send('click');

@@ -9,13 +9,8 @@
   var h = new Date().getHours(), t = h >= 7 && h < 19 ? "light" : "dark";
   var q = location.search.match(/[?&]theme=(light|dark)\b/); if (q) t = q[1];
   document.documentElement.setAttribute("data-theme", t);
-  // gv5: a visitor who closed the Also from us strip before never sees it; gv6: Arabic (saved, a #ar address or the phone language) is right to left before anything draws
+  // gv5: a visitor who closed the Also from us strip before never sees it
   try { if (localStorage.getItem("xstrip-closed") === "1") document.documentElement.classList.add("xclosed"); } catch (e) {}
-  var L = ["en", "ms", "id", "th", "vi", "fil", "zh", "es", "pl", "cs", "ru", "ar"], g = location.hash.slice(1), s = null, a = { tl: "fil", "in": "id" };
-  try { s = localStorage.getItem("site-lang"); } catch (e) {}
-  if (L.indexOf(g) < 0) g = L.indexOf(s) >= 0 ? s : (function () { for (var i = 0, l = navigator.languages || [navigator.language || "en"]; i < l.length; i++) { var b = String(l[i]).toLowerCase().split("-")[0]; b = a[b] || b; if (L.indexOf(b) >= 0) return b; } return "en"; })();
-  if (g === "ar") document.documentElement.dir = "rtl";
-  if (g !== "en") { document.documentElement.classList.add("langwait"); setTimeout(function () { document.documentElement.classList.remove("langwait"); }, 1000); }   // kv1: no English first frame, then a jump; 1 s limit
 })();
 </script>
 <title>Oppo access card and Google Wallet: questions</title>
@@ -166,7 +161,6 @@ h1, h2 { text-wrap: balance; font-family: var(--display); letter-spacing: -.025e
 .bar .wrap { display: flex; align-items: center; height: 52px; max-width: 1120px; }
 .brand { color: inherit; text-decoration: none !important; display: flex; align-items: center; gap: 9px; font: 600 17px/1 var(--display); letter-spacing: -.02em; }
 .brand svg { width: 26px; height: 26px; }
-.bar .langwrap { margin-inline-start: auto; }
 
 main { padding-block: 40px 56px; }
 h1 { font-size: clamp(1.9rem, 4.4vw, 2.6rem); line-height: 1.12; font-weight: 700; margin: 0 0 14px; }
@@ -193,16 +187,13 @@ footer { padding-block: 16px 32px; color: var(--muted); font-size: .8rem; line-h
 footer .wrap::before { content: ""; display: block; border-top: 1px solid var(--line); margin-bottom: 22px; }
 footer p { margin: 0 0 8px; }
 
-/* ---- the new look on this page: the home page's top strip and bar (Questions link, language button), tap sizes, tighter spacing ---- */
+/* ---- the new look on this page: the home page's top strip and bar (Questions link), tap sizes, tighter spacing ---- */
 html { scroll-padding-top: calc(64px + var(--strip-h, 0px)); }
 .bar .wrap { gap: 10px; }
 .bar .brand { flex-shrink: 0; min-height: 44px; }
 .spacer { flex: 1; }
 .qlink { flex-shrink: 0; display: inline-flex; align-items: center; height: 44px; padding: 0 10px; border-radius: 999px; color: var(--ink); font: 500 .88rem var(--body); text-decoration: none !important; white-space: nowrap; }
 .qlink:hover { background: var(--quiet); }
-.bar .langwrap { margin-inline-start: 0; }
-.bar #langBtn { height: 44px; }
-@media (max-width: 520px) { .bar #langBtn .now { display: none; } }
 :root { --fill: #E8E8ED; --seg-on: #FFFFFF; }
 :root[data-theme="dark"] { --fill: #1D1D1F; --seg-on: #3A3A3C; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fill: #1D1D1F; --seg-on: #3A3A3C; } }
@@ -220,14 +211,10 @@ td > a:only-child, main p > a[href="/#careful"], main p > a[href^="mailto:"] { d
 /* the line below a mailto link paints over its lower padding (only 40 px took a tap); position:relative lifts the link above it. The other two links already measure 50+ px, so they stay as they are */
 main p > a[href^="mailto:"] { position: relative; }
 footer p:has(> a) { display: flex; flex-wrap: wrap; align-items: center; column-gap: .3em; margin: 0; } footer p > a { display: inline-block; padding-block: 14px; } /* gv8 */
-.toc { margin-top: 20px; padding-block: 4px; } html.langwait main, html.langwait .bar .qlink { visibility: hidden; }
+.toc { margin-top: 20px; padding-block: 4px; }
 .toc li { margin: 0; } .toc a { display: block; box-sizing: border-box; min-height: 44px; padding-block: 10px; } /* hv2: each question is one 44 px band, no overlap with its neighbours, the number beside the first line */
-@media (max-width: 380px) { .bar .wrap { gap: 6px; } .qlink { padding: 0 6px; } .bar #langBtn > svg { display: none; } } /* kv2: the bar fits a 320 px phone in every language (the flag stays) */
-#langMenu button { min-height: 44px; }
-#langMenu { max-height: calc(100vh - 120px); } /* gv1: all 12 rows of 44 px show on a laptop and a normal phone; a very short screen scrolls */
+@media (max-width: 380px) { .bar .wrap { gap: 6px; } .qlink { padding: 0 6px; } } /* kv2: the bar fits a 320 px phone */
 .xclosed .xstrip { display: none; } /* gv5 */
-/* Arabic page: a line that stays English among Arabic ones keeps its place at the right and its words run left to right */
-[data-ltr="w"] { unicode-bidi: plaintext; text-align: right; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --blue-text: #6FA8FF; } }
 .xstrip a:hover .go { text-decoration: underline; text-underline-offset: 3px; }
 .xstrip .x { flex: none; width: 44px; align-self: stretch; border: 0; background: none; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }
@@ -235,121 +222,108 @@ main { padding-block: 24px 40px; }
 h2 { margin: 36px 0 8px; }
 .cta { margin: 40px 0 0; }
 .cta a.btn { min-height: 44px; display: inline-flex; align-items: center; }
-html[dir="rtl"] .toc ol, html[dir="rtl"] ol.steps { padding-left: 0; padding-right: 1.3em; }
-html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
 </style>
 </head>
 <body id="top">
-<header class="bar" id="bar"><div class="xstrip" id="xstrip"><a href="/floataway/"><img src="../assets/floataway-logo.svg" alt=""><span data-i18n="strip.text">Also from us: <b>FloatAway</b>, Smart Sidebar apps open full screen on Oppo.</span><span class="go" data-i18n="strip.go">See FloatAway ›</span><span class="sh" data-i18n="n.also-from-us-floataway.5keiwv">Also from us: <b>FloatAway</b> ›</span></a><button class="x" type="button" aria-label="Close" data-i18n-attr="aria-label:strip.close">×</button></div><div class="wrap" id="barIn"><a class="brand" href="/" aria-label="TapSwitch home page" data-i18n-attr="aria-label:bar.brand">
+<header class="bar" id="bar"><div class="xstrip" id="xstrip"><a href="/floataway/"><img src="../assets/floataway-logo.svg" alt=""><span>Also from us: <b>FloatAway</b>, Smart Sidebar apps open full screen on Oppo.</span><span class="go">See FloatAway ›</span><span class="sh">Also from us: <b>FloatAway</b> ›</span></a><button class="x" type="button" aria-label="Close">×</button></div><div class="wrap" id="barIn"><a class="brand" href="/" aria-label="TapSwitch home page">
       <svg viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="tsBg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6FB0FF"/><stop offset=".5" stop-color="#4C86EC"/><stop offset="1" stop-color="#2E5DC0"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#tsBg)"/><g fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path d="M35,44 L73,44 M73,44 L65,36 M73,44 L65,52"/><path d="M73,64 L35,64 M35,64 L43,56 M35,64 L43,72"/></g></svg>
       TapSwitch
-    </a><span class="spacer"></span><a class="qlink" href="/help/" aria-current="page" data-i18n="bar.help">Questions</a></div></header>
+    </a><span class="spacer"></span><a class="qlink" href="/help/" aria-current="page">Questions</a></div></header>
 <main>
   <div class="wrap">
-    <h1 data-i18n="h1">Access card and Google Wallet not working together on Oppo and other Android phones</h1>
-    <p class="lede" data-i18n="lede">Your phone can offer only one tap card at a time. Here is why the two fight, how to fix it by hand for free, and how TapSwitch does it for you.</p>
+    <h1>Access card and Google Wallet not working together on Oppo and other Android phones</h1>
+    <p class="lede">Your phone can offer only one tap card at a time. Here is why the two fight, how to fix it by hand for free, and how TapSwitch does it for you.</p>
 
-    <nav class="toc" aria-label="Questions on this page" data-i18n-attr="aria-label:toc.aria">
+    <nav class="toc" aria-label="Questions on this page">
       <ol>
-        <li><a data-i18n="q1" href="#why">Why does my access card stop working when Google Wallet is set up?</a></li>
-        <li><a data-i18n="q2" href="#by-hand">How do I switch the default tap card by hand?</a></li>
-        <li><a data-i18n="q3" href="#what-it-does">What does TapSwitch actually do?</a></li>
-        <li><a data-i18n="q4" href="#wallet-default">Can Google Wallet be the default instead?</a></li>
-        <li><a data-i18n="q5" href="#oppo-popup">Why does the Oppo Access Card app ask to be the default?</a></li>
-        <li><a data-i18n="q6" href="#phones">Does it work on Samsung, Xiaomi or Pixel phones?</a></li>
-        <li><a data-i18n="q7" href="#safe">Is it safe, and can it see my cards?</a></li>
-        <li><a data-i18n="q8" href="#play-store">Why is it not on the Play Store?</a></li>
-        <li><a data-i18n="n.what-happens-after-the.1e7yxg0" href="#trial">What happens after the 14-day free trial?</a></li>
-        <li><a data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2" href="#new-phone">What if I get a new phone or reset mine?</a></li>
-        <li><a data-i18n="q10" href="#every-way">What are all the ways to use an access card and Google Wallet together?</a></li>
+        <li><a href="#why">Why does my access card stop working when Google Wallet is set up?</a></li>
+        <li><a href="#by-hand">How do I switch the default tap card by hand?</a></li>
+        <li><a href="#what-it-does">What does TapSwitch actually do?</a></li>
+        <li><a href="#wallet-default">Can Google Wallet be the default instead?</a></li>
+        <li><a href="#oppo-popup">Why does the Oppo Access Card app ask to be the default?</a></li>
+        <li><a href="#phones">Does it work on Samsung, Xiaomi or Pixel phones?</a></li>
+        <li><a href="#safe">Is it safe, and can it see my cards?</a></li>
+        <li><a href="#play-store">Why is it not on the Play Store?</a></li>
+        <li><a href="#trial">What happens after the 14-day free trial?</a></li>
+        <li><a href="#new-phone">What if I get a new phone or reset mine?</a></li>
+        <li><a href="#every-way">What are all the ways to use an access card and Google Wallet together?</a></li>
       </ol>
     </nav>
 
-    <h2 id="why" data-i18n="q1">Why does my access card stop working when Google Wallet is set up?</h2>
-    <p data-i18n="n.an-android-phone-offer.r1zhis">An Android phone offers one tap card at a time: the default. If Google Wallet is the default, door readers get Google Wallet, not your access card, so the door stays shut.</p>
-    <p data-i18n="n.if-you-make-the-access.1mlyu36">If you make the access card the default, the shop card machine stops seeing Google Wallet. Without help, you switch back and forth by hand every day.</p>
+    <h2 id="why">Why does my access card stop working when Google Wallet is set up?</h2>
+    <p>An Android phone offers one tap card at a time: the default. If Google Wallet is the default, door readers get Google Wallet, not your access card, so the door stays shut.</p>
+    <p>If you make the access card the default, the shop card machine stops seeing Google Wallet. Without help, you switch back and forth by hand every day.</p>
 
-    <h2 id="by-hand" data-i18n="q2">How do I switch the default tap card by hand?</h2>
-    <p data-i18n="a2.1">You can do it for free in your phone’s settings:</p>
+    <h2 id="by-hand">How do I switch the default tap card by hand?</h2>
+    <p>You can do it for free in your phone’s settings:</p>
     <ol class="steps">
-      <li data-i18n="a2.2">Open <b>Settings</b> and search for <b>contactless</b>.</li>
-      <li data-i18n="a2.3">Open <b>Contactless payments</b>. Some phones call it <b>Tap and pay</b>.</li>
-      <li data-i18n="a2.4">Pick your access card before you reach the office door.</li>
-      <li data-i18n="a2.5">Pick Google Wallet again before you pay.</li>
+      <li>Open <b>Settings</b> and search for <b>contactless</b>.</li>
+      <li>Open <b>Contactless payments</b>. Some phones call it <b>Tap and pay</b>.</li>
+      <li>Pick your access card before you reach the office door.</li>
+      <li>Pick Google Wallet again before you pay.</li>
     </ol>
-    <p data-i18n="n.if-your-phone-has-a-se.kii7nn">If your phone has a setting to use the default unless another payment app is open, turn it on first. Some phones, including the Oppo Find X9, do not have it.</p>
+    <p>If your phone has a setting to use the default unless another payment app is open, turn it on first. Some phones, including the Oppo Find X9, do not have it.</p>
 
-    <h2 id="what-it-does" data-i18n="q3">What does TapSwitch actually do?</h2>
-    <p data-i18n="a3.1">TapSwitch does the switching for you. Your access card stays the default all day. When you open Google Wallet, TapSwitch hands the tap over to it. When you close Google Wallet, the access card comes back.</p>
-    <p data-i18n="n.you-never-open-setting.56h87b">You never open Settings again.</p>
+    <h2 id="what-it-does">What does TapSwitch actually do?</h2>
+    <p>TapSwitch does the switching for you. Your access card stays the default all day. When you open Google Wallet, TapSwitch hands the tap over to it. When you close Google Wallet, the access card comes back.</p>
+    <p>You never open Settings again.</p>
 
-    <h2 id="wallet-default" data-i18n="q4">Can Google Wallet be the default instead?</h2>
-    <p data-i18n="a4.1">Yes. Turn on <b>Reverse mode</b> in the app. Google Wallet then stays the default, and your access card takes over only while its app is open.</p>
+    <h2 id="wallet-default">Can Google Wallet be the default instead?</h2>
+    <p>Yes. Turn on <b>Reverse mode</b> in the app. Google Wallet then stays the default, and your access card takes over only while its app is open.</p>
 
-    <h2 id="oppo-popup" data-i18n="q5">Why does the Oppo Access Card app ask to be the default?</h2>
-    <p data-i18n="n.in-reverse-mode-google.1go0cx7">In Reverse mode, Google Wallet is the default. Since 3.3.0, Oppo’s Access Card app shows no pop-up when you open it from a dark screen. Tap “Set it up” on the home screen once, and the pop-up stays away when your phone is awake too.</p>
-    <p data-i18n="n.if-a-pop-up-still-show.xnu5bf">If a pop-up still shows, leave it on screen and tap the reader. TapSwitch has already switched to your access card, so the door opens.</p>
+    <h2 id="oppo-popup">Why does the Oppo Access Card app ask to be the default?</h2>
+    <p>In Reverse mode, Google Wallet is the default. Since 3.3.0, Oppo’s Access Card app shows no pop-up when you open it from a dark screen. Tap “Set it up” on the home screen once, and the pop-up stays away when your phone is awake too.</p>
+    <p>If a pop-up still shows, leave it on screen and tap the reader. TapSwitch has already switched to your access card, so the door opens.</p>
 
-    <h2 id="phones" data-i18n="q6">Does it work on Samsung, Xiaomi or Pixel phones?</h2>
-    <p data-i18n="n.tapswitch-works-on-opp.1xtd0ff">TapSwitch works on Oppo and OnePlus ColorOS phones with Android 16 or newer. It is built and used daily on ColorOS. Other ColorOS phones with the Access Card feature on Android 16 or newer should work but are untested.</p>
-    <p data-i18n="n.the-14-day-free-trial.dq7qks">The 14-day free trial lets you find out on your own phone before you pay.</p>
+    <h2 id="phones">Does it work on Samsung, Xiaomi or Pixel phones?</h2>
+    <p>TapSwitch works on Oppo and OnePlus ColorOS phones with Android 16 or newer. It is built and used daily on ColorOS. Other ColorOS phones with the Access Card feature on Android 16 or newer should work but are untested.</p>
+    <p>The 14-day free trial lets you find out on your own phone before you pay.</p>
 
-    <h2 id="safe" data-i18n="q7">Is it safe, and can it see my cards?</h2>
-    <p data-i18n="a6.1">TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader.</p>
-    <p data-i18n="n.it-goes-online-to-chec.cebage">It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href="/#careful">How to check it</a></p>
+    <h2 id="safe">Is it safe, and can it see my cards?</h2>
+    <p>TapSwitch cannot read card numbers, payments or door logs. It only picks which app answers the reader.</p>
+    <p>It goes online to check for updates, once a day and when you open Settings. The same check reads a short signed list of replaced codes. That check sends no code and no Device ID. There is no account to sign in to. You can scan the file for free on VirusTotal before you install it. <a href="/#careful">How to check it</a></p>
 
-    <h2 id="play-store" data-i18n="q8">Why is it not on the Play Store?</h2>
-    <p data-i18n="n.one-person-makes-and-s.1nyrm85">One person makes and sells TapSwitch, straight from this site. You download the file here. Your phone asks once whether to allow it.</p>
-    <p data-i18n="a7.2">Because it does not come from the Play Store, your phone shows a warning, which is normal.</p>
+    <h2 id="play-store">Why is it not on the Play Store?</h2>
+    <p>One person makes and sells TapSwitch, straight from this site. You download the file here. Your phone asks once whether to allow it.</p>
+    <p>Because it does not come from the Play Store, your phone shows a warning, which is normal.</p>
 
-    <h2 id="trial" data-i18n="n.what-happens-after-the.1e7yxg0">What happens after the 14-day free trial?</h2>
-    <p data-i18n="a8.1">TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing.</p>
+    <h2 id="trial">What happens after the 14-day free trial?</h2>
+    <p>TapSwitch costs US$7.35, paid once. If you do not buy it, TapSwitch stops switching when the trial ends and your phone goes back to how it was. You owe nothing.</p>
 
-    <h2 id="new-phone" data-i18n="n.what-if-i-get-a-new-ph.1pxk2z2">What if I get a new phone or reset mine?</h2>
-    <p data-i18n="n.your-code-is-tied-to-o.1b7tp3d">Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
-    <p data-i18n="n.keep-your-unlock-email.3mwa1i">Keep your unlock email. Your code is also under Settings in the app.</p>
+    <h2 id="new-phone">What if I get a new phone or reset mine?</h2>
+    <p>Your code is tied to one phone. It keeps working through updates, and the same code works again if you reinstall TapSwitch. A factory reset or a new phone gives the phone a new Device ID, so it needs a new code. A replacement is free each time you move: email your receipt to <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a>. The old code stops working once that phone goes online with the latest TapSwitch. A phone on an older version, or one that never goes online, keeps its old code. Your new phone is never affected.</p>
+    <p>Keep your unlock email. Your code is also under Settings in the app.</p>
 
-    <h2 id="every-way" data-i18n="q10">What are all the ways to use an access card and Google Wallet together?</h2>
-    <p data-i18n="a9.1">There are three. Pick the one that fits your day.</p>
+    <h2 id="every-way">What are all the ways to use an access card and Google Wallet together?</h2>
+    <p>There are three. Pick the one that fits your day.</p>
     <div class="ways"><table>
-      <tr><th data-i18n="ways.r0.c1">Way</th><th data-i18n="ways.r0.c2">Cost</th><th data-i18n="ways.r0.c3">What you do every day</th></tr>
-      <tr><td data-i18n="ways.r1.c1"><a href="#by-hand">Switch by hand in Settings</a></td><td data-i18n="ways.r1.c2">Free</td><td data-i18n="ways.r1.c3">Change the default before every door, and again before you pay</td></tr>
-      <tr><td data-i18n="ways.r2.c1">Carry the plastic access card, if your office gave you one</td><td data-i18n="ways.r2.c2">Free</td><td data-i18n="ways.r2.c3">Keep the card with you. Your phone stays on Google Wallet</td></tr>
-      <tr><td data-i18n="ways.r3.c1"><a href="/">TapSwitch</a></td><td data-i18n="ways.r3.c2"><span style="white-space: nowrap">US$7.35</span> once, after 14 days free</td><td data-i18n="n.nothing-tap-at-the-doo.4d0c31"><b>Nothing.</b> Tap at the door, pay with Google Wallet. TapSwitch switches for you, so you never open Settings.</td></tr>
+      <tr><th>Way</th><th>Cost</th><th>What you do every day</th></tr>
+      <tr><td><a href="#by-hand">Switch by hand in Settings</a></td><td>Free</td><td>Change the default before every door, and again before you pay</td></tr>
+      <tr><td>Carry the plastic access card, if your office gave you one</td><td>Free</td><td>Keep the card with you. Your phone stays on Google Wallet</td></tr>
+      <tr><td><a href="/">TapSwitch</a></td><td><span style="white-space: nowrap">US$7.35</span> once, after 14 days free</td><td><b>Nothing.</b> Tap at the door, pay with Google Wallet. TapSwitch switches for you, so you never open Settings.</td></tr>
     </table></div>
 
     <div class="cta">
-      <p data-i18n="n.try-it-free-on-your-ow.13aj9oz">Try it free on your own phone for 14 days. Setup takes about five minutes.</p>
-      <a class="btn" data-i18n="cta.btn" href="/#price">Get TapSwitch</a>
+      <p>Try it free on your own phone for 14 days. Setup takes about five minutes.</p>
+      <a class="btn" href="/#price">Get TapSwitch</a>
     </div>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <p data-i18n="foot.1">Made by one person, for one annoying problem. Contact me: <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a></p>
-    <p data-i18n="foot.2">TapSwitch is not affiliated with Google or Oppo.</p>
+    <p>Made by one person, for one annoying problem. Contact me: <a href="mailto:hello@tapswitch.fyi">hello@tapswitch.fyi</a></p>
+    <p>TapSwitch is not affiliated with Google or Oppo.</p>
   </div>
 </footer>
-<script src="../assets/lang/lang.js"></script>
-<script src="../assets/lang/help.js"></script>
 <script>
-/* The top strip closes for good on this browser (live behaviour). No language counter in the drafts. */
+/* The top strip closes for good on this browser (live behaviour). */
 (function () {
-  document.documentElement.classList.remove("langwait");   // the language words are in
-  if (window.TSLang) {
-    var dirs = function (lang) {
-      [].slice.call(document.querySelectorAll("[data-ltr]")).forEach(function (el) { el.removeAttribute("data-ltr"); });
-      if (lang === "ar") [].slice.call(document.querySelectorAll("[data-i18n]")).forEach(function (el) { var t = el.textContent; if (/[A-Za-z]{3}/.test(t) && !/[\u0600-\u06FF]/.test(t)) el.setAttribute("data-ltr", "w"); });
-    };
-    TSLang.onChange(dirs); dirs(TSLang.lang);
-  }
   var xs = document.getElementById("xstrip");
   var fit = function () { document.documentElement.style.setProperty("--strip-h", (xs.isConnected ? xs.offsetHeight : 0) + "px"); };
   var closed = false; try { closed = localStorage.getItem("xstrip-closed") === "1"; } catch (e) {}
   if (closed) xs.remove();
   else xs.querySelector(".x").onclick = function () { xs.remove(); fit(); try { localStorage.setItem("xstrip-closed", "1"); } catch (e) {} };
   fit(); addEventListener("resize", fit);
-  if (window.TSLang) TSLang.onChange(fit);   // jv1: a new language can change the strip height
 })();
 </script>
 <script>
@@ -368,26 +342,6 @@ html[dir="rtl"] .ways th, html[dir="rtl"] .ways td { text-align: right; }
   function send(stage) { try { navigator.sendBeacon(url, JSON.stringify({ stage: stage })); } catch (e) {} }
   var day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   try { if (localStorage.getItem('ts-day') !== day) { localStorage.setItem('ts-day', day); send('visit'); } } catch (e) { send('visit'); }
-  // lang-view-start
-  // One language view per browser per day per language; no storage means once per page load.
-  function langView(code, day, store, send, seen, prefix) {
-    try {
-      if (store.getItem('ts-owner')) return;
-      if (store.getItem(prefix + code) === day) return;
-      store.setItem(prefix + code, day);
-    } catch (e) {
-      if (seen[code]) return;
-      seen[code] = 1;
-    }
-    send(code);
-  }
-  // lang-view-end
-  var langSeen = {}, langStore = null;
-  try { langStore = localStorage; } catch (e) {}
-  function sendLang(code) { try { navigator.sendBeacon(url, JSON.stringify({ stage: 'lang', lang: code })); } catch (e) {} }
-  function langViewed(code) { langView(code, day, langStore, sendLang, langSeen, 'ts-lang-'); }
-  langViewed((window.TSLang && window.TSLang.lang) || 'en');
-  if (window.TSLang && window.TSLang.onChange) window.TSLang.onChange(langViewed);
   document.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('a[href$="/TapSwitch.apk"]')) send('click');
   }, true);
