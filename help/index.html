@@ -343,7 +343,7 @@ h2 { margin: 36px 0 8px; }
   var day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   try { if (localStorage.getItem('ts-day') !== day) { localStorage.setItem('ts-day', day); send('visit'); } } catch (e) { send('visit'); }
   document.addEventListener('click', function (e) {
-    if (e.target.closest && e.target.closest('a[href$="/TapSwitch.apk"]')) send('click');
+    if (e.target.closest && e.target.closest('a[href$="/download/"]')) send('click');
   }, true);
 })();
 </script>

@@ -340,9 +340,9 @@ h2 { margin: 36px 0 8px; }
   function send(stage) { try { navigator.sendBeacon(url, JSON.stringify({ stage: stage })); } catch (e) {} }
   var day = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   try { if (localStorage.getItem('fa-day') !== day) { localStorage.setItem('fa-day', day); send('visit'); } } catch (e) { /* storage blocked: send nothing rather than a visit on every page load */ }
-  // only a real link counts: the Download link to the FloatAway.apk file (the new buttons carry no data-download mark)
+  // only a real link counts: the Download link to /floataway/download/ (the new buttons carry no data-download mark)
   document.addEventListener('click', function (e) {
-    if (e.target.closest && e.target.closest('a[href$="/FloatAway.apk"]')) send('click');
+    if (e.target.closest && e.target.closest('a[href$="/download/"]')) send('click');
   }, true);
 })();
 </script>
